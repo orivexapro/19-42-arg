@@ -37,7 +37,9 @@ def clearance(obj):
 for obj in [O['modern_arm_chair_01'],O['Entrance_Door'],*[o for o in O['ASSET_WoodenTable_01'].children_recursive if o.type=='MESH']]:
     clearance(obj)
 print('LOOSE_IMAGES',[(i.name,i.filepath) for i in bpy.data.images if i.filepath and not i.packed_file and i.source=='FILE'])
-with bpy.data.libraries.load(str(Path(bpy.data.filepath).with_name('19-41_bibliotheque_braise.blend')),assets_only=True) as (src,dst):
+scene_path=Path(bpy.data.filepath)
+library='19-41_bibliotheque_r06.blend' if scene_path.stem=='19-41_braise_r06' else '19-41_bibliotheque_braise.blend'
+with bpy.data.libraries.load(str(scene_path.with_name(library)),assets_only=True) as (src,dst):
     print('LIBRARY',sorted(src.collections))
     dst.collections=src.collections
 print('APPENDED',[(c.name,len(c.all_objects)) for c in dst.collections])

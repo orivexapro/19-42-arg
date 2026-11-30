@@ -9,6 +9,8 @@ Les essais aux mêmes angles ont révélé une surexposition sur le portable et 
 Prochain geste en cas d’interruption : compter les f_0001.png à f_0480.png dans assets/cinematic/braise-r06 et vérifier si le rendu Blender est actif. Reprendre les numéros manquants sur la scène R06. Assembler avec scripts/assemble_r06.py en passant la vidéo R05 puis le chemin de sortie R06. Contrôler avec scripts/check_review_video.mjs suivi du MP4 et de 1280x720. La diffusion sur le site attend la validation de la copie de revue.
 
 
+**Vérification des mouvements et de la disposition.** Le commit 8d8e876 sauvegarde la scène, les variantes et le preset sur la branche de développement. Les matrices évaluées de la caméra, de la cible de regard, de la porte, de la béquille, du siège, du bouton, du poignet et des os de la main ont exactement la même empreinte dans R05 et R06 sur les 480 images. Le centre de la souris se trouve 21,8 cm à droite du bord droit du clavier en vue assise. Le déplacement relatif entre deux points des plans proche et lointain est de 5,2 pixels entre les images 98 et 132 en 720p. Les vérifications sont reproductibles avec scripts/check_r06_animation.py et scripts/check_braise.py. Les premiers PNG complets sont sur disque et la scène ignore les numéros déjà rendus lors d’une reprise.
+
 ## Copie de revue R05 — 26 novembre 2026
 
 **Prochaine action** — regarder `19-41_Paris-Braise_R05.mp4` et recueillir le retour artistique avant le master navigateur ou toute intégration sur le site. La production publique est à cb49d98. La scène, les actions, les textures et la bibliothèque de revue sont sauvegardées sur la branche `dev/cinematique-paris-30fps` au commit a513bac (précédents jalons 7ff656c et d5b8379).
