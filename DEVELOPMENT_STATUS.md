@@ -2,6 +2,8 @@
 
 ## Paris-Braise R06 · production du 30 novembre
 
+**Sauvegarde vérifiée.** Le ZIP de 610 entrées et 740 583 068 octets a réussi le contrôle CRC intégral. Les empreintes du MP4 et de la scène R06 dans le ZIP correspondent aux originaux. SHA-256 du ZIP : `79806d3e21423a1f177bcc8b94b9de33ae06291576442577280666a3e586e440`. Les fichiers de `outputs/` et du dossier `OneDrive/Documents/19-41-production/` ont été relus et comparés. La synchronisation distante OneDrive reste à confirmer.
+
 Avant modification, les deux copies de la sauvegarde intégrale R05 ont été vérifiées par SHA-256 (5952d280…434faaa6). La révision de départ sur dev/cinematique-paris-30fps est 5fea76d. La scène R06, la bibliothèque du preset et le panorama original sont enregistrés dans assets/cinematic/. Le fichier de travail est blender/19-41_braise_r06.blend.
 
 Les essais aux mêmes angles ont révélé une surexposition sur le portable et un décalage de prise après simplification du fauteuil. La version retenue réduit la puissance de la lampe, éclaire le côté droit, rétablit le retour naturel de la baie et conserve les surfaces de contact avec une dissolution limitée à 0,025 degré. Troisième comparaison effectuée sur poignée, Paris, fauteuil, bouton et écran. Les mesures de maintien sur les trois objets retrouvent 0,15 mm. Distance minimale de l’œil à la porte 23,2 cm, au fauteuil 52,4 cm, à la table 32,7 cm. Bibliothèque rouverte et preset, scène modèle et neuf collections contrôlés.
