@@ -1,5 +1,12 @@
 # Bibliothèque de ressources — 19:41
 
+## Variantes de production R06
+
+La scène source R05 et ses cartes restent dans leurs fichiers versionnés. La scène sœur R06 embarque les variantes de table, fauteuil, lampe, porte, quincaillerie, main, manche, ordinateur et architecture. Les licences d’origine des modèles sont listées ci-dessous. Les matériaux R06 sont des créations du projet. Le clavier porte une sérigraphie AZERTY locale. Le panorama original paris-braise-r06.png a été généré pour cette production avec l’outil intégré, sur description textuelle. Les cinq images privées ont servi de références visuelles.
+
+Ouvrir **19-41_bibliotheque_r06.blend** dans le dossier assets/cinematic/blender. Le navigateur de ressources donne accès aux collections de mobilier, de main, de menuiserie, de lumière et aux trois plans de Paris. Ajouter le groupe de compositeur **19-41 Cinematic Low Poly** pour traiter une autre image. Pour récupérer également le réglage caméra, la cadence, les ombres et le flou de mouvement, ajouter la scène modèle du même nom depuis la section Scene du fichier. Placer la nouvelle mise au point selon l’action.
+
+
 ## Révision du 26 novembre
 
 Les cinq images fournies servent uniquement à la direction artistique, en consultation privée. Le panorama de production original est `assets/cinematic/source_assets/generated/paris-braise.png`, généré avec l'outil intégré sur description textuelle. Les modèles Poly Haven et Innerscene ci-dessous sont conservés. L'ancien effet de démarrage de Zeraora est un traitement de données numériques, pas une prise de son de machine.

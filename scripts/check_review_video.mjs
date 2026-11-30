@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const file = await readFile(process.argv[2]);
+const [width,height] = (process.argv[3] || '854x480').split('x').map(Number);
 const profile = await mkdtemp(join(tmpdir(), 'arg-braise-review-'));
 let deliver;
 const completed = new Promise(resolve => { deliver = resolve; });
@@ -48,7 +49,7 @@ const timeout = setTimeout(() => deliver({error:'Playback timeout'}), 60000);
 try {
     const result = await completed;
     console.log(JSON.stringify(result));
-    if (!result.ended || result.width !== 854 || result.height !== 480 ||
+    if (!result.ended || result.width !== width || result.height !== height ||
         Math.abs(result.played-16) > .05 || result.decoded < 475 || !result.audioBytes)
         process.exitCode = 1;
 } finally {

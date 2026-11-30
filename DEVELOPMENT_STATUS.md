@@ -1,5 +1,14 @@
 # État du développement — 19:41
 
+## Paris-Braise R06 · production du 30 novembre
+
+Avant modification, les deux copies de la sauvegarde intégrale R05 ont été vérifiées par SHA-256 (5952d280…434faaa6). La révision de départ sur dev/cinematique-paris-30fps est 5fea76d. La scène R06, la bibliothèque du preset et le panorama original sont enregistrés dans assets/cinematic/. Le fichier de travail est blender/19-41_braise_r06.blend.
+
+Les essais aux mêmes angles ont révélé une surexposition sur le portable et un décalage de prise après simplification du fauteuil. La version retenue réduit la puissance de la lampe, éclaire le côté droit, rétablit le retour naturel de la baie et conserve les surfaces de contact avec une dissolution limitée à 0,025 degré. Troisième comparaison effectuée sur poignée, Paris, fauteuil, bouton et écran. Les mesures de maintien sur les trois objets retrouvent 0,15 mm. Distance minimale de l’œil à la porte 23,2 cm, au fauteuil 52,4 cm, à la table 32,7 cm. Bibliothèque rouverte et preset, scène modèle et neuf collections contrôlés.
+
+Prochain geste en cas d’interruption : compter les f_0001.png à f_0480.png dans assets/cinematic/braise-r06 et vérifier si le rendu Blender est actif. Reprendre les numéros manquants sur la scène R06. Assembler avec scripts/assemble_r06.py en passant la vidéo R05 puis le chemin de sortie R06. Contrôler avec scripts/check_review_video.mjs suivi du MP4 et de 1280x720. La diffusion sur le site attend la validation de la copie de revue.
+
+
 ## Copie de revue R05 — 26 novembre 2026
 
 **Prochaine action** — regarder `19-41_Paris-Braise_R05.mp4` et recueillir le retour artistique avant le master navigateur ou toute intégration sur le site. La production publique est à cb49d98. La scène, les actions, les textures et la bibliothèque de revue sont sauvegardées sur la branche `dev/cinematique-paris-30fps` au commit a513bac (précédents jalons 7ff656c et d5b8379).
