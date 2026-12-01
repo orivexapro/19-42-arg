@@ -13,8 +13,10 @@
 .document{background-color:#eee8d8;background-image:linear-gradient(90deg,rgba(83,59,34,.04) 1px,transparent 1px),linear-gradient(rgba(83,59,34,.03) 1px,transparent 1px);background-size:22px 22px;box-shadow:0 12px 28px rgba(0,0,0,.25);border:1px solid #c6bca4}.government-brand{border-bottom:3px double #293c4b;padding-bottom:12px}.government-logo{box-shadow:inset 0 0 0 2px #263e4d,0 0 0 1px #263e4d}
 @media(max-width:760px){.start-apps{grid-template-columns:repeat(4,1fr)}.explorer-body{grid-template-columns:64px 1fr}.explorer-sidebar span,.explorer-sidebar>small{display:none}.explorer-sidebar button{justify-content:center}.explorer-search{width:130px}.window{min-width:300px}.desktop-icons{grid-template-columns:repeat(2,90px);width:190px}.app-icon{width:86px}.language-panel{width:calc(100vw - 18px)}}
 
-/* Archive OS: emblem for Start, centered Start menu on all screen sizes. */
+/* Simple Start logo and centered menu. */
 .start-button{display:grid;place-items:center;cursor:pointer}
-.start-button .start-logo{display:block;width:36px;height:36px;flex:none;filter:drop-shadow(0 0 5px rgba(105,209,211,.23))}
+.start-button .start-logo{display:block;width:36px;height:36px;flex:none}
 .start-button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 .start-menu{left:50%;right:auto;transform:translateX(-50%);bottom:calc(var(--taskbar-h) + 13px);max-width:calc(100vw - 18px)}
+
+#win-notes .window-content{overflow:auto}#win-notes textarea.notes{height:180px;min-height:120px}#win-notes .report-draft{min-height:150px}

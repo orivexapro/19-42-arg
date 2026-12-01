@@ -9,7 +9,7 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="game.css?v=3.0.0">
-  <link rel="stylesheet" href="shell.css?v=3.0.1">
+  <link rel="stylesheet" href="shell.css?v=3.0.2">
 </head>
 <body>
   <section id="intro" class="intro" aria-label="Introduction">
@@ -31,7 +31,7 @@
       <footer><span class="user-avatar">AM</span><b>SESSION A. MOREL</b><button id="reset" class="tiny">Réinitialiser</button></footer>
     </section>
     <footer class="taskbar">
-      <button id="start" class="start-button" aria-label="Ouvrir le menu Démarrer" aria-controls="start-menu" title="Démarrer"><svg class="start-logo" viewBox="0 0 48 48" role="img" aria-label="Emblème circulaire Archive OS" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="start-logo-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9f1ea"/><stop offset="1" stop-color="#58b8c5"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="#102c39" stroke="url(#start-logo-gradient)" stroke-width="2"/><circle cx="24" cy="24" r="14.5" fill="none" stroke="#76cdd1" stroke-opacity=".38" stroke-width="1"/><path d="M24 13 34 31H14Z" fill="none" stroke="url(#start-logo-gradient)" stroke-width="2.8" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.3" fill="#e3ad66"/><path d="M24 9v5M24 34v5" stroke="#e3ad66" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <button id="start" class="start-button" aria-label="Ouvrir le menu Démarrer" aria-controls="start-menu" title="Démarrer"><svg class="start-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="#2684df" d="M23 4 A20 20 0 0 0 4 23 H23Z M25 4 A20 20 0 0 1 44 23 H25Z M4 25 A20 20 0 0 0 23 44 V25Z M44 25 A20 20 0 0 1 25 44 V25Z"/></svg></button>
       <div id="running" class="running"></div>
       <div class="tray"><button id="quick-settings" class="tray-button" aria-label="Paramètres rapides">⌁</button><button id="sound" class="tray-button" aria-label="Sound">🔊</button><span id="network-indicator">●</span><button id="language-indicator" class="language-indicator">FRA</button><span id="clock"><b>19:41</b><small>18/10/2129</small></span></div>
     </footer>
@@ -41,6 +41,6 @@
   </main>
   <div id="modal-root"></div>
   <div id="toast" class="toast" aria-live="polite"></div>
-  <script type="module" src="app.js?v=3.0.0"></script>
+  <script type="module" src="app.js?v=3.0.2"></script>
 </body>
 </html>
