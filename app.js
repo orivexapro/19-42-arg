@@ -111,7 +111,11 @@ function setLanguage(lang){state.lang=lang;save();renderDesktop();renderQuickPan
 
 function showPowerScreen(isShutdown){
   const overlay=$("#save-resume-screen");
+  $("#start-menu").classList.add("hidden");
+  $("#power-menu").classList.add("hidden");
+  overlay.hidden=false;
   overlay.classList.remove("hidden");
+  $("#desktop").inert=true;
   overlay.querySelector("h2").textContent=isShutdown?(state.lang==="fr"?"Ordinateur éteint":"Computer powered off"):(state.lang==="fr"?"Partie sauvegardée":"Saved game");
   overlay.querySelector("p").textContent=isShutdown?(state.lang==="fr"?"La progression a été enregistrée sur cet appareil.":"Your progress was saved on this device."):(state.lang==="fr"?"Reprendre l’enquête là où vous l’avez laissée.":"Continue your investigation where you left off.");
   $("#resume-save").textContent=isShutdown?(state.lang==="fr"?"Rallumer et reprendre":"Power on and resume"):(state.lang==="fr"?"Reprendre la partie":"Resume game");
@@ -126,11 +130,16 @@ $("#save-quit").onclick=()=>{
   showPowerScreen(true);
 };
 $("#resume-save").onclick=()=>{
-  localStorage.removeItem(SUSPEND_KEY);
-  $("#save-resume-screen").classList.add("hidden");
+  const overlay=$("#save-resume-screen");
+  overlay.hidden=true;
+  overlay.classList.add("hidden");
+  $("#desktop").inert=false;
+  $("#start-menu").classList.add("hidden");
   $("#power-menu").classList.add("hidden");
+  try{localStorage.removeItem(SUSPEND_KEY)}catch{}
+  $("#start").focus();
 };
-window.addEventListener("pagehide",()=>save());
-$("#start").onclick=$("#start-menu").classList.toggle("hidden");$("#start-close").onclick=()=>$("#start-menu").classList.add("hidden");$("#start-search").oninput=e=>{$$("#start-apps button").forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase()))};$("#replay-intro").onclick=()=>{$("#desktop").classList.add("hidden");$("#start-menu").classList.add("hidden");runIntro(true)};$("#quick-settings").onclick=()=>{$("#quick-panel").classList.toggle("hidden");$("#language-panel").classList.add("hidden");renderQuickPanel()};$("#language-indicator").onclick=()=>{$("#language-panel").classList.toggle("hidden");$("#quick-panel").classList.add("hidden")};$("#sound").onclick=()=>{state.muted=!state.muted;$("#sound").textContent=state.muted?"🔇":"🔊";save()};$("#reset").onclick=()=>{if(confirm(state.lang==="fr"?"Réinitialiser la partie ? Toutes les notes et les énigmes résolues seront définitivement effacées.":"Reset this game? All notes and solved puzzles will be permanently erased.")){localStorage.removeItem(STORAGE_KEY);localStorage.removeItem(SUSPEND_KEY);location.reload()}};document.addEventListener("pointerdown",e=>{if(!e.target.closest("#context-menu"))$("#context-menu").classList.add("hidden")});document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#start-menu").classList.add("hidden");$("#quick-panel").classList.add("hidden");$("#language-panel").classList.add("hidden");$("#context-menu").classList.add("hidden")}});
+window.addEventListener("pagehide",()=>{if(localStorage.getItem(STORAGE_KEY)!==null)save()});
+$("#start").onclick=()=>$("#start-menu").classList.toggle("hidden");$("#start-close").onclick=()=>$("#start-menu").classList.add("hidden");$("#start-search").oninput=e=>{$$("#start-apps button").forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase()))};$("#replay-intro").onclick=()=>{$("#desktop").classList.add("hidden");$("#start-menu").classList.add("hidden");runIntro(true)};$("#quick-settings").onclick=()=>{$("#quick-panel").classList.toggle("hidden");$("#language-panel").classList.add("hidden");renderQuickPanel()};$("#language-indicator").onclick=()=>{$("#language-panel").classList.toggle("hidden");$("#quick-panel").classList.add("hidden")};$("#sound").onclick=()=>{state.muted=!state.muted;$("#sound").textContent=state.muted?"🔇":"🔊";save()};$("#reset").onclick=()=>{if(confirm(state.lang==="fr"?"Réinitialiser la partie ? Toutes les notes et les énigmes résolues seront définitivement effacées.":"Reset this game? All notes and solved puzzles will be permanently erased.")){localStorage.removeItem(STORAGE_KEY);localStorage.removeItem(SUSPEND_KEY);location.reload()}};document.addEventListener("pointerdown",e=>{if(!e.target.closest("#context-menu"))$("#context-menu").classList.add("hidden")});document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#start-menu").classList.add("hidden");$("#quick-panel").classList.add("hidden");$("#language-panel").classList.add("hidden");$("#context-menu").classList.add("hidden")}});
 setInterval(()=>{if(Date.now()-(state.lastProgressAt||Date.now())>30*60*1000&&!$(".hint-thought")){const h=document.createElement("div");h.className="hint-thought";h.textContent=state.lang==="fr"?"Je devrais peut-être recouper un élément déjà vu avec un autre outil du bureau…":"Perhaps I should cross-check something I have already seen with another desktop tool…";document.body.appendChild(h);setTimeout(()=>h.remove(),9000)}},60000);
 renderDesktop();renderQuickPanel();$("#sound").textContent=state.muted?"🔇":"🔊";runIntro();if(hadSavedGame&&state.introSeen)showPowerScreen(localStorage.getItem(SUSPEND_KEY)==="1");

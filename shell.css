@@ -35,3 +35,6 @@
 .save-resume-card h2{font-size:24px;margin:17px 0 6px}
 .save-resume-card p{color:#bbd1da;line-height:1.55}
 .save-resume-card button{margin-top:20px;padding:12px 22px}
+
+/* A dismissed power overlay must never participate in hit testing. */
+#save-resume-screen[hidden],#save-resume-screen.hidden{display:none!important;pointer-events:none!important}
