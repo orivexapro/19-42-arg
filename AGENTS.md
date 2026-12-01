@@ -1,5 +1,9 @@
 # Travail cinématographique
 
+## Référence de production
+
+La validation du 1er décembre 2026 autorise la publication de Paris-Braise FINAL R01 après vérification de la lecture et des interactions. Garder R06 et sa bibliothèque comme référence graphique pour les futures scènes. Préparer chaque révision dans une scène sœur et conserver les images numérotées ainsi que les pistes sonores séparées. Exercer le passage du film au bureau dans un vrai navigateur sur la version destinée au public.
+
 Pour tout travail suivant R06, partir de la scène versionnée et consulter le preset **19-41 Cinematic Low Poly** de la bibliothèque R06. Conserver les originaux, protéger les surfaces de préhension et comparer des images aux mêmes angles. La souris se trouve à droite en vue assise. Une nouvelle passe sonore relève d’une demande distincte.
 
 

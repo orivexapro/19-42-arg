@@ -1,5 +1,11 @@
 # État du développement — 19:41
 
+## Paris-Braise FINAL R01 · 1er décembre 2026
+
+Validation graphique reçue pour R06 (« R062 » dans le message). L’archive R06 de référence a été vérifiée avant production. Les cinq pistes séparées, le mix stéréo, la capture native du bureau et la scène sœur Full HD sont enregistrés. Les contrôles de pose sur 480 images retrouvent la même empreinte pour les trajectoires. Le mix mesure −33,8 LUFS / −16,2 dBTP.
+
+**En cours.** Rendu natif des 480 PNG 1920 × 1080 à 30 i/s dans `assets/cinematic/braise-final-r01/`. Après interruption, ouvrir la scène FINAL R01 et reprendre au premier PNG manquant. Après la dernière image, exécuter `scripts/encode_final_r01.py` avec le chemin du master, vérifier les deux films, puis tester le lecteur local et publié avec `scripts/check_intro_flow.mjs`. La branche de production reste au jeu précédent jusqu’à vérification locale.
+
 ## Paris-Braise R06 · production du 30 novembre
 
 **Sauvegarde vérifiée.** Le ZIP de 610 entrées et 740 583 068 octets a réussi le contrôle CRC intégral. Les empreintes du MP4 et de la scène R06 dans le ZIP correspondent aux originaux. SHA-256 du ZIP : `79806d3e21423a1f177bcc8b94b9de33ae06291576442577280666a3e586e440`. Les fichiers de `outputs/` et du dossier `OneDrive/Documents/19-41-production/` ont été relus et comparés. La synchronisation distante OneDrive reste à confirmer.

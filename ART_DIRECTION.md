@@ -1,5 +1,9 @@
 # Direction artistique de 19:41 — 26 novembre 2026
 
+## Référence visuelle approuvée le 1er décembre 2026
+
+Paris-Braise R06, désignée « R062 » lors de la validation, fixe la direction graphique des prochaines cinématiques de 19:41. FINAL R01 reprend ses décors, matériaux, lumières, mouvements et compositeur. Consulter la scène R06 et sa bibliothèque avant de préparer un nouveau plan. La différence de définition entre la revue 720p et le master 1080p vient du rendu natif de la scène.
+
 ## Paris-Braise R06 · référence du 30 novembre
 
 L’enduit blanc mat conserve du gris bleuté dans les ombres. La porte bleue, le chêne ciré, le tissu pétrole et la coque ardoise du portable forment la palette intérieure. Le fil du bois se lit en grandes plages. Les plats de la main et les bords des pièces métalliques prennent la lumière. Préserver la silhouette de chaque doigt, la section de la poignée et le profil des accoudoirs.
