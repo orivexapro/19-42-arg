@@ -101,7 +101,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Histoires de nuit",
-              "en": "Histoires de nuit"
+              "en": "Night Stories"
             },
             "genre": "documentary",
             "desc": {
@@ -113,7 +113,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "cinema",
             "desc": {
@@ -125,7 +125,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les routes du monde",
-              "en": "Les routes du monde"
+              "en": "Roads of the World"
             },
             "genre": "news",
             "desc": {
@@ -137,7 +137,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premiers regards",
-              "en": "Premiers regards"
+              "en": "First Glimpses"
             },
             "genre": "series",
             "desc": {
@@ -173,7 +173,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La maison des idées",
-              "en": "La maison des idées"
+              "en": "House of Ideas"
             },
             "genre": "games",
             "desc": {
@@ -185,7 +185,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le jeu des voisins",
-              "en": "The Neighbours’ Game"
+              "en": "The Neighbours' Game"
             },
             "genre": "music",
             "desc": {
@@ -233,7 +233,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au fil du temps",
-              "en": "Au fil du temps"
+              "en": "Through Time"
             },
             "genre": "news",
             "desc": {
@@ -293,7 +293,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le débat tardif",
-              "en": "Le débat tardif"
+              "en": "The Late Debate"
             },
             "genre": "music",
             "desc": {
@@ -313,7 +313,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musique en veille",
-              "en": "Musique en veille"
+              "en": "Music on Standby"
             },
             "genre": "cinema",
             "desc": {
@@ -325,7 +325,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Lectures à voix basse",
-              "en": "Lectures à voix basse"
+              "en": "Soft-Spoken Readings"
             },
             "genre": "news",
             "desc": {
@@ -337,7 +337,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Planète discrète",
-              "en": "Planète discrète"
+              "en": "Quiet Planet"
             },
             "genre": "series",
             "desc": {
@@ -349,7 +349,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "L’heure bleue",
-              "en": "L’heure bleue"
+              "en": "The Blue Hour"
             },
             "genre": "kids",
             "desc": {
@@ -361,7 +361,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Matin pratique",
-              "en": "Matin pratique"
+              "en": "Practical Mornings"
             },
             "genre": "food",
             "desc": {
@@ -373,7 +373,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Carnets de cuisine",
-              "en": "Carnets de cuisine"
+              "en": "Kitchen Notebooks"
             },
             "genre": "games",
             "desc": {
@@ -385,7 +385,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Marchés et saisons",
-              "en": "Marchés et saisons"
+              "en": "Markets and Seasons"
             },
             "genre": "music",
             "desc": {
@@ -397,7 +397,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le bureau des curiosités",
-              "en": "Le bureau des curiosités"
+              "en": "Curiosity Desk"
             },
             "genre": "culture",
             "desc": {
@@ -409,7 +409,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition de midi",
-              "en": "Édition de midi"
+              "en": "Midday Edition"
             },
             "genre": "documentary",
             "desc": {
@@ -433,7 +433,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Jardins de quartier",
-              "en": "Jardins de quartier"
+              "en": "Neighbourhood Gardens"
             },
             "genre": "news",
             "desc": {
@@ -445,7 +445,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au quotidien",
-              "en": "Au quotidien"
+              "en": "Everyday Life"
             },
             "genre": "series",
             "desc": {
@@ -493,7 +493,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Chroniques de la scène",
-              "en": "Chroniques de la scène"
+              "en": "Stage Chronicles"
             },
             "genre": "music",
             "desc": {
@@ -505,7 +505,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les heures calmes",
-              "en": "Les heures calmes"
+              "en": "Quiet Hours"
             },
             "genre": "culture",
             "desc": {
@@ -548,7 +548,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Ciné de minuit",
-              "en": "Ciné de minuit"
+              "en": "Midnight Cinema"
             },
             "genre": "news",
             "desc": {
@@ -560,7 +560,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Archives vivantes",
-              "en": "Archives vivantes"
+              "en": "Living Archives"
             },
             "genre": "series",
             "desc": {
@@ -572,7 +572,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Voyages immobiles",
-              "en": "Voyages immobiles"
+              "en": "Armchair Journeys"
             },
             "genre": "kids",
             "desc": {
@@ -584,7 +584,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil nature",
-              "en": "Réveil nature"
+              "en": "Nature Awakens"
             },
             "genre": "food",
             "desc": {
@@ -596,7 +596,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Forme et santé",
-              "en": "Forme et santé"
+              "en": "Fitness and Health"
             },
             "genre": "games",
             "desc": {
@@ -608,7 +608,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Atelier science",
-              "en": "Atelier science"
+              "en": "Science Workshop"
             },
             "genre": "music",
             "desc": {
@@ -620,7 +620,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "En famille",
-              "en": "En famille"
+              "en": "Family Time"
             },
             "genre": "culture",
             "desc": {
@@ -632,7 +632,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le grand questionnaire",
-              "en": "The Big Quiz"
+              "en": "The Great Quiz"
             },
             "genre": "documentary",
             "desc": {
@@ -644,7 +644,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "La revue des sciences",
-              "en": "La revue des sciences"
+              "en": "Science Review"
             },
             "genre": "cinema",
             "desc": {
@@ -656,7 +656,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Notre planète",
-              "en": "Notre planète"
+              "en": "Our Planet"
             },
             "genre": "news",
             "desc": {
@@ -668,7 +668,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Ciné jeunesse",
-              "en": "Ciné jeunesse"
+              "en": "Youth Cinema"
             },
             "genre": "series",
             "desc": {
@@ -680,7 +680,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le feuilleton du port",
-              "en": "Le feuilleton du port"
+              "en": "The Harbour Serial"
             },
             "genre": "kids",
             "desc": {
@@ -728,7 +728,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Les nuits du cinéma",
-              "en": "Les nuits du cinéma"
+              "en": "Nights at the Movies"
             },
             "genre": "culture",
             "desc": {
@@ -740,7 +740,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Collection patrimoine",
-              "en": "Collection patrimoine"
+              "en": "Heritage Collection"
             },
             "genre": "documentary",
             "desc": {
@@ -760,7 +760,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les ondes silencieuses",
-              "en": "Les ondes silencieuses"
+              "en": "Silent Airwaves"
             },
             "genre": "series",
             "desc": {
@@ -772,7 +772,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Séries d’antan",
-              "en": "Séries d’antan"
+              "en": "Series of Yesteryear"
             },
             "genre": "kids",
             "desc": {
@@ -784,7 +784,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoire des villes",
-              "en": "Histoire des villes"
+              "en": "History of Cities"
             },
             "genre": "food",
             "desc": {
@@ -796,7 +796,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "La grande traversée",
-              "en": "La grande traversée"
+              "en": "The Great Crossing"
             },
             "genre": "games",
             "desc": {
@@ -808,7 +808,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Premières notes",
-              "en": "Premières notes"
+              "en": "First Notes"
             },
             "genre": "music",
             "desc": {
@@ -820,7 +820,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Cartoons du matin",
-              "en": "Cartoons du matin"
+              "en": "Morning Cartoons"
             },
             "genre": "culture",
             "desc": {
@@ -832,7 +832,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Musique à la carte",
-              "en": "Musique à la carte"
+              "en": "Music by Request"
             },
             "genre": "documentary",
             "desc": {
@@ -844,7 +844,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Dossiers ouverts",
-              "en": "Dossiers ouverts"
+              "en": "Open Cases"
             },
             "genre": "cinema",
             "desc": {
@@ -856,7 +856,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture express",
-              "en": "Culture express"
+              "en": "Culture Express"
             },
             "genre": "news",
             "desc": {
@@ -868,7 +868,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Atelier des images",
-              "en": "Atelier des images"
+              "en": "Image Workshop"
             },
             "genre": "series",
             "desc": {
@@ -880,7 +880,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La grande époque",
-              "en": "La grande époque"
+              "en": "The Grand Era"
             },
             "genre": "kids",
             "desc": {
@@ -892,7 +892,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le salon du livre",
-              "en": "Le salon du livre"
+              "en": "Book Salon"
             },
             "genre": "food",
             "desc": {
@@ -904,7 +904,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le monde à table",
-              "en": "Le monde à table"
+              "en": "The World at the Table"
             },
             "genre": "games",
             "desc": {
@@ -916,7 +916,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "À hauteur d’homme",
-              "en": "À hauteur d’homme"
+              "en": "At Human Height"
             },
             "genre": "music",
             "desc": {
@@ -928,7 +928,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Documentaire du soir",
-              "en": "Documentaire du soir"
+              "en": "Documentary Evening"
             },
             "genre": "culture",
             "desc": {
@@ -940,7 +940,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Concert intime",
-              "en": "Concert intime"
+              "en": "Intimate Concert"
             },
             "genre": "documentary",
             "desc": {
@@ -952,7 +952,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Fréquence nocturne",
-              "en": "Fréquence nocturne"
+              "en": "Night Frequency"
             },
             "genre": "cinema",
             "desc": {
@@ -995,7 +995,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Histoires de nuit",
-              "en": "Histoires de nuit"
+              "en": "Night Stories"
             },
             "genre": "cinema",
             "desc": {
@@ -1007,7 +1007,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "news",
             "desc": {
@@ -1019,7 +1019,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les routes du monde",
-              "en": "Les routes du monde"
+              "en": "Roads of the World"
             },
             "genre": "series",
             "desc": {
@@ -1031,7 +1031,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premiers regards",
-              "en": "Premiers regards"
+              "en": "First Glimpses"
             },
             "genre": "kids",
             "desc": {
@@ -1067,7 +1067,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La maison des idées",
-              "en": "La maison des idées"
+              "en": "House of Ideas"
             },
             "genre": "music",
             "desc": {
@@ -1079,7 +1079,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le jeu des voisins",
-              "en": "The Neighbours’ Game"
+              "en": "The Neighbours' Game"
             },
             "genre": "culture",
             "desc": {
@@ -1127,7 +1127,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au fil du temps",
-              "en": "Au fil du temps"
+              "en": "Through Time"
             },
             "genre": "series",
             "desc": {
@@ -1187,7 +1187,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le débat tardif",
-              "en": "Le débat tardif"
+              "en": "The Late Debate"
             },
             "genre": "culture",
             "desc": {
@@ -1207,7 +1207,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musique en veille",
-              "en": "Musique en veille"
+              "en": "Music on Standby"
             },
             "genre": "news",
             "desc": {
@@ -1219,7 +1219,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Lectures à voix basse",
-              "en": "Lectures à voix basse"
+              "en": "Soft-Spoken Readings"
             },
             "genre": "series",
             "desc": {
@@ -1231,7 +1231,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Planète discrète",
-              "en": "Planète discrète"
+              "en": "Quiet Planet"
             },
             "genre": "kids",
             "desc": {
@@ -1243,7 +1243,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "L’heure bleue",
-              "en": "L’heure bleue"
+              "en": "The Blue Hour"
             },
             "genre": "food",
             "desc": {
@@ -1255,7 +1255,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Matin pratique",
-              "en": "Matin pratique"
+              "en": "Practical Mornings"
             },
             "genre": "games",
             "desc": {
@@ -1267,7 +1267,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Carnets de cuisine",
-              "en": "Carnets de cuisine"
+              "en": "Kitchen Notebooks"
             },
             "genre": "music",
             "desc": {
@@ -1279,7 +1279,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Marchés et saisons",
-              "en": "Marchés et saisons"
+              "en": "Markets and Seasons"
             },
             "genre": "culture",
             "desc": {
@@ -1291,7 +1291,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le bureau des curiosités",
-              "en": "Le bureau des curiosités"
+              "en": "Curiosity Desk"
             },
             "genre": "documentary",
             "desc": {
@@ -1303,7 +1303,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition de midi",
-              "en": "Édition de midi"
+              "en": "Midday Edition"
             },
             "genre": "cinema",
             "desc": {
@@ -1327,7 +1327,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Jardins de quartier",
-              "en": "Jardins de quartier"
+              "en": "Neighbourhood Gardens"
             },
             "genre": "series",
             "desc": {
@@ -1339,7 +1339,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au quotidien",
-              "en": "Au quotidien"
+              "en": "Everyday Life"
             },
             "genre": "kids",
             "desc": {
@@ -1387,7 +1387,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Chroniques de la scène",
-              "en": "Chroniques de la scène"
+              "en": "Stage Chronicles"
             },
             "genre": "culture",
             "desc": {
@@ -1399,7 +1399,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les heures calmes",
-              "en": "Les heures calmes"
+              "en": "Quiet Hours"
             },
             "genre": "documentary",
             "desc": {
@@ -1442,7 +1442,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Ciné de minuit",
-              "en": "Ciné de minuit"
+              "en": "Midnight Cinema"
             },
             "genre": "series",
             "desc": {
@@ -1454,7 +1454,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Archives vivantes",
-              "en": "Archives vivantes"
+              "en": "Living Archives"
             },
             "genre": "kids",
             "desc": {
@@ -1466,7 +1466,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Voyages immobiles",
-              "en": "Voyages immobiles"
+              "en": "Armchair Journeys"
             },
             "genre": "food",
             "desc": {
@@ -1478,7 +1478,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil nature",
-              "en": "Réveil nature"
+              "en": "Nature Awakens"
             },
             "genre": "games",
             "desc": {
@@ -1490,7 +1490,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Forme et santé",
-              "en": "Forme et santé"
+              "en": "Fitness and Health"
             },
             "genre": "music",
             "desc": {
@@ -1502,7 +1502,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Atelier science",
-              "en": "Atelier science"
+              "en": "Science Workshop"
             },
             "genre": "culture",
             "desc": {
@@ -1514,7 +1514,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "En famille",
-              "en": "En famille"
+              "en": "Family Time"
             },
             "genre": "documentary",
             "desc": {
@@ -1526,7 +1526,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le grand questionnaire",
-              "en": "The Big Quiz"
+              "en": "The Great Quiz"
             },
             "genre": "cinema",
             "desc": {
@@ -1538,7 +1538,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "La revue des sciences",
-              "en": "La revue des sciences"
+              "en": "Science Review"
             },
             "genre": "news",
             "desc": {
@@ -1550,7 +1550,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Notre planète",
-              "en": "Notre planète"
+              "en": "Our Planet"
             },
             "genre": "series",
             "desc": {
@@ -1562,7 +1562,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Ciné jeunesse",
-              "en": "Ciné jeunesse"
+              "en": "Youth Cinema"
             },
             "genre": "kids",
             "desc": {
@@ -1574,7 +1574,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le feuilleton du port",
-              "en": "Le feuilleton du port"
+              "en": "The Harbour Serial"
             },
             "genre": "food",
             "desc": {
@@ -1622,7 +1622,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Les nuits du cinéma",
-              "en": "Les nuits du cinéma"
+              "en": "Nights at the Movies"
             },
             "genre": "documentary",
             "desc": {
@@ -1634,7 +1634,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Collection patrimoine",
-              "en": "Collection patrimoine"
+              "en": "Heritage Collection"
             },
             "genre": "cinema",
             "desc": {
@@ -1654,7 +1654,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les ondes silencieuses",
-              "en": "Les ondes silencieuses"
+              "en": "Silent Airwaves"
             },
             "genre": "kids",
             "desc": {
@@ -1666,7 +1666,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Séries d’antan",
-              "en": "Séries d’antan"
+              "en": "Series of Yesteryear"
             },
             "genre": "food",
             "desc": {
@@ -1678,7 +1678,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoire des villes",
-              "en": "Histoire des villes"
+              "en": "History of Cities"
             },
             "genre": "games",
             "desc": {
@@ -1690,7 +1690,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "La grande traversée",
-              "en": "La grande traversée"
+              "en": "The Great Crossing"
             },
             "genre": "music",
             "desc": {
@@ -1702,7 +1702,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Premières notes",
-              "en": "Premières notes"
+              "en": "First Notes"
             },
             "genre": "culture",
             "desc": {
@@ -1714,7 +1714,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Cartoons du matin",
-              "en": "Cartoons du matin"
+              "en": "Morning Cartoons"
             },
             "genre": "documentary",
             "desc": {
@@ -1726,7 +1726,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Musique à la carte",
-              "en": "Musique à la carte"
+              "en": "Music by Request"
             },
             "genre": "cinema",
             "desc": {
@@ -1738,7 +1738,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Dossiers ouverts",
-              "en": "Dossiers ouverts"
+              "en": "Open Cases"
             },
             "genre": "news",
             "desc": {
@@ -1750,7 +1750,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture express",
-              "en": "Culture express"
+              "en": "Culture Express"
             },
             "genre": "series",
             "desc": {
@@ -1762,7 +1762,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Atelier des images",
-              "en": "Atelier des images"
+              "en": "Image Workshop"
             },
             "genre": "kids",
             "desc": {
@@ -1774,7 +1774,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La grande époque",
-              "en": "La grande époque"
+              "en": "The Grand Era"
             },
             "genre": "food",
             "desc": {
@@ -1786,7 +1786,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le salon du livre",
-              "en": "Le salon du livre"
+              "en": "Book Salon"
             },
             "genre": "games",
             "desc": {
@@ -1798,7 +1798,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le monde à table",
-              "en": "Le monde à table"
+              "en": "The World at the Table"
             },
             "genre": "music",
             "desc": {
@@ -1810,7 +1810,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "À hauteur d’homme",
-              "en": "À hauteur d’homme"
+              "en": "At Human Height"
             },
             "genre": "culture",
             "desc": {
@@ -1822,7 +1822,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Documentaire du soir",
-              "en": "Documentaire du soir"
+              "en": "Documentary Evening"
             },
             "genre": "documentary",
             "desc": {
@@ -1834,7 +1834,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Concert intime",
-              "en": "Concert intime"
+              "en": "Intimate Concert"
             },
             "genre": "cinema",
             "desc": {
@@ -1846,7 +1846,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Fréquence nocturne",
-              "en": "Fréquence nocturne"
+              "en": "Night Frequency"
             },
             "genre": "news",
             "desc": {
@@ -1889,7 +1889,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Histoires de nuit",
-              "en": "Histoires de nuit"
+              "en": "Night Stories"
             },
             "genre": "news",
             "desc": {
@@ -1901,7 +1901,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "series",
             "desc": {
@@ -1913,7 +1913,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les routes du monde",
-              "en": "Les routes du monde"
+              "en": "Roads of the World"
             },
             "genre": "kids",
             "desc": {
@@ -1925,7 +1925,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premiers regards",
-              "en": "Premiers regards"
+              "en": "First Glimpses"
             },
             "genre": "food",
             "desc": {
@@ -1961,7 +1961,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La maison des idées",
-              "en": "La maison des idées"
+              "en": "House of Ideas"
             },
             "genre": "culture",
             "desc": {
@@ -1973,7 +1973,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le jeu des voisins",
-              "en": "The Neighbours’ Game"
+              "en": "The Neighbours' Game"
             },
             "genre": "documentary",
             "desc": {
@@ -2021,7 +2021,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au fil du temps",
-              "en": "Au fil du temps"
+              "en": "Through Time"
             },
             "genre": "kids",
             "desc": {
@@ -2081,7 +2081,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le débat tardif",
-              "en": "Le débat tardif"
+              "en": "The Late Debate"
             },
             "genre": "documentary",
             "desc": {
@@ -2101,7 +2101,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musique en veille",
-              "en": "Musique en veille"
+              "en": "Music on Standby"
             },
             "genre": "series",
             "desc": {
@@ -2113,7 +2113,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Lectures à voix basse",
-              "en": "Lectures à voix basse"
+              "en": "Soft-Spoken Readings"
             },
             "genre": "kids",
             "desc": {
@@ -2125,7 +2125,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Planète discrète",
-              "en": "Planète discrète"
+              "en": "Quiet Planet"
             },
             "genre": "food",
             "desc": {
@@ -2137,7 +2137,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "L’heure bleue",
-              "en": "L’heure bleue"
+              "en": "The Blue Hour"
             },
             "genre": "games",
             "desc": {
@@ -2149,7 +2149,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Matin pratique",
-              "en": "Matin pratique"
+              "en": "Practical Mornings"
             },
             "genre": "music",
             "desc": {
@@ -2161,7 +2161,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Carnets de cuisine",
-              "en": "Carnets de cuisine"
+              "en": "Kitchen Notebooks"
             },
             "genre": "culture",
             "desc": {
@@ -2173,7 +2173,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Marchés et saisons",
-              "en": "Marchés et saisons"
+              "en": "Markets and Seasons"
             },
             "genre": "documentary",
             "desc": {
@@ -2185,7 +2185,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le bureau des curiosités",
-              "en": "Le bureau des curiosités"
+              "en": "Curiosity Desk"
             },
             "genre": "cinema",
             "desc": {
@@ -2197,7 +2197,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition de midi",
-              "en": "Édition de midi"
+              "en": "Midday Edition"
             },
             "genre": "news",
             "desc": {
@@ -2221,7 +2221,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Jardins de quartier",
-              "en": "Jardins de quartier"
+              "en": "Neighbourhood Gardens"
             },
             "genre": "kids",
             "desc": {
@@ -2233,7 +2233,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au quotidien",
-              "en": "Au quotidien"
+              "en": "Everyday Life"
             },
             "genre": "food",
             "desc": {
@@ -2281,7 +2281,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Chroniques de la scène",
-              "en": "Chroniques de la scène"
+              "en": "Stage Chronicles"
             },
             "genre": "documentary",
             "desc": {
@@ -2293,7 +2293,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les heures calmes",
-              "en": "Les heures calmes"
+              "en": "Quiet Hours"
             },
             "genre": "cinema",
             "desc": {
@@ -2336,7 +2336,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Ciné de minuit",
-              "en": "Ciné de minuit"
+              "en": "Midnight Cinema"
             },
             "genre": "kids",
             "desc": {
@@ -2348,7 +2348,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Archives vivantes",
-              "en": "Archives vivantes"
+              "en": "Living Archives"
             },
             "genre": "food",
             "desc": {
@@ -2360,7 +2360,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Voyages immobiles",
-              "en": "Voyages immobiles"
+              "en": "Armchair Journeys"
             },
             "genre": "games",
             "desc": {
@@ -2372,7 +2372,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil nature",
-              "en": "Réveil nature"
+              "en": "Nature Awakens"
             },
             "genre": "music",
             "desc": {
@@ -2384,7 +2384,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Forme et santé",
-              "en": "Forme et santé"
+              "en": "Fitness and Health"
             },
             "genre": "culture",
             "desc": {
@@ -2396,7 +2396,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Atelier science",
-              "en": "Atelier science"
+              "en": "Science Workshop"
             },
             "genre": "documentary",
             "desc": {
@@ -2408,7 +2408,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "En famille",
-              "en": "En famille"
+              "en": "Family Time"
             },
             "genre": "cinema",
             "desc": {
@@ -2420,7 +2420,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le grand questionnaire",
-              "en": "The Big Quiz"
+              "en": "The Great Quiz"
             },
             "genre": "news",
             "desc": {
@@ -2432,7 +2432,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "La revue des sciences",
-              "en": "La revue des sciences"
+              "en": "Science Review"
             },
             "genre": "series",
             "desc": {
@@ -2444,7 +2444,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Notre planète",
-              "en": "Notre planète"
+              "en": "Our Planet"
             },
             "genre": "kids",
             "desc": {
@@ -2456,7 +2456,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Ciné jeunesse",
-              "en": "Ciné jeunesse"
+              "en": "Youth Cinema"
             },
             "genre": "food",
             "desc": {
@@ -2468,7 +2468,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le feuilleton du port",
-              "en": "Le feuilleton du port"
+              "en": "The Harbour Serial"
             },
             "genre": "games",
             "desc": {
@@ -2516,7 +2516,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Les nuits du cinéma",
-              "en": "Les nuits du cinéma"
+              "en": "Nights at the Movies"
             },
             "genre": "cinema",
             "desc": {
@@ -2528,7 +2528,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Collection patrimoine",
-              "en": "Collection patrimoine"
+              "en": "Heritage Collection"
             },
             "genre": "news",
             "desc": {
@@ -2548,7 +2548,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les ondes silencieuses",
-              "en": "Les ondes silencieuses"
+              "en": "Silent Airwaves"
             },
             "genre": "food",
             "desc": {
@@ -2560,7 +2560,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Séries d’antan",
-              "en": "Séries d’antan"
+              "en": "Series of Yesteryear"
             },
             "genre": "games",
             "desc": {
@@ -2572,7 +2572,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoire des villes",
-              "en": "Histoire des villes"
+              "en": "History of Cities"
             },
             "genre": "music",
             "desc": {
@@ -2584,7 +2584,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "La grande traversée",
-              "en": "La grande traversée"
+              "en": "The Great Crossing"
             },
             "genre": "culture",
             "desc": {
@@ -2596,7 +2596,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Premières notes",
-              "en": "Premières notes"
+              "en": "First Notes"
             },
             "genre": "documentary",
             "desc": {
@@ -2608,7 +2608,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Cartoons du matin",
-              "en": "Cartoons du matin"
+              "en": "Morning Cartoons"
             },
             "genre": "cinema",
             "desc": {
@@ -2620,7 +2620,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Musique à la carte",
-              "en": "Musique à la carte"
+              "en": "Music by Request"
             },
             "genre": "news",
             "desc": {
@@ -2632,7 +2632,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Dossiers ouverts",
-              "en": "Dossiers ouverts"
+              "en": "Open Cases"
             },
             "genre": "series",
             "desc": {
@@ -2644,7 +2644,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture express",
-              "en": "Culture express"
+              "en": "Culture Express"
             },
             "genre": "kids",
             "desc": {
@@ -2656,7 +2656,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Atelier des images",
-              "en": "Atelier des images"
+              "en": "Image Workshop"
             },
             "genre": "food",
             "desc": {
@@ -2668,7 +2668,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La grande époque",
-              "en": "La grande époque"
+              "en": "The Grand Era"
             },
             "genre": "games",
             "desc": {
@@ -2680,7 +2680,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le salon du livre",
-              "en": "Le salon du livre"
+              "en": "Book Salon"
             },
             "genre": "music",
             "desc": {
@@ -2692,7 +2692,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le monde à table",
-              "en": "Le monde à table"
+              "en": "The World at the Table"
             },
             "genre": "culture",
             "desc": {
@@ -2704,7 +2704,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "À hauteur d’homme",
-              "en": "À hauteur d’homme"
+              "en": "At Human Height"
             },
             "genre": "documentary",
             "desc": {
@@ -2716,7 +2716,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Documentaire du soir",
-              "en": "Documentaire du soir"
+              "en": "Documentary Evening"
             },
             "genre": "cinema",
             "desc": {
@@ -2728,7 +2728,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Concert intime",
-              "en": "Concert intime"
+              "en": "Intimate Concert"
             },
             "genre": "news",
             "desc": {
@@ -2740,7 +2740,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Fréquence nocturne",
-              "en": "Fréquence nocturne"
+              "en": "Night Frequency"
             },
             "genre": "series",
             "desc": {
@@ -2783,7 +2783,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Histoires de nuit",
-              "en": "Histoires de nuit"
+              "en": "Night Stories"
             },
             "genre": "series",
             "desc": {
@@ -2795,7 +2795,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "kids",
             "desc": {
@@ -2807,7 +2807,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les routes du monde",
-              "en": "Les routes du monde"
+              "en": "Roads of the World"
             },
             "genre": "food",
             "desc": {
@@ -2819,7 +2819,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premiers regards",
-              "en": "Premiers regards"
+              "en": "First Glimpses"
             },
             "genre": "games",
             "desc": {
@@ -2855,7 +2855,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La maison des idées",
-              "en": "La maison des idées"
+              "en": "House of Ideas"
             },
             "genre": "documentary",
             "desc": {
@@ -2867,7 +2867,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le jeu des voisins",
-              "en": "The Neighbours’ Game"
+              "en": "The Neighbours' Game"
             },
             "genre": "cinema",
             "desc": {
@@ -2915,7 +2915,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au fil du temps",
-              "en": "Au fil du temps"
+              "en": "Through Time"
             },
             "genre": "food",
             "desc": {
@@ -2975,7 +2975,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le débat tardif",
-              "en": "Le débat tardif"
+              "en": "The Late Debate"
             },
             "genre": "cinema",
             "desc": {
@@ -2995,7 +2995,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musique en veille",
-              "en": "Musique en veille"
+              "en": "Music on Standby"
             },
             "genre": "kids",
             "desc": {
@@ -3007,7 +3007,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Lectures à voix basse",
-              "en": "Lectures à voix basse"
+              "en": "Soft-Spoken Readings"
             },
             "genre": "food",
             "desc": {
@@ -3019,7 +3019,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Planète discrète",
-              "en": "Planète discrète"
+              "en": "Quiet Planet"
             },
             "genre": "games",
             "desc": {
@@ -3031,7 +3031,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "L’heure bleue",
-              "en": "L’heure bleue"
+              "en": "The Blue Hour"
             },
             "genre": "music",
             "desc": {
@@ -3043,7 +3043,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Matin pratique",
-              "en": "Matin pratique"
+              "en": "Practical Mornings"
             },
             "genre": "culture",
             "desc": {
@@ -3055,7 +3055,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Carnets de cuisine",
-              "en": "Carnets de cuisine"
+              "en": "Kitchen Notebooks"
             },
             "genre": "documentary",
             "desc": {
@@ -3067,7 +3067,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Marchés et saisons",
-              "en": "Marchés et saisons"
+              "en": "Markets and Seasons"
             },
             "genre": "cinema",
             "desc": {
@@ -3079,7 +3079,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le bureau des curiosités",
-              "en": "Le bureau des curiosités"
+              "en": "Curiosity Desk"
             },
             "genre": "news",
             "desc": {
@@ -3091,7 +3091,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition de midi",
-              "en": "Édition de midi"
+              "en": "Midday Edition"
             },
             "genre": "series",
             "desc": {
@@ -3115,7 +3115,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Jardins de quartier",
-              "en": "Jardins de quartier"
+              "en": "Neighbourhood Gardens"
             },
             "genre": "food",
             "desc": {
@@ -3127,7 +3127,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au quotidien",
-              "en": "Au quotidien"
+              "en": "Everyday Life"
             },
             "genre": "games",
             "desc": {
@@ -3175,7 +3175,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Chroniques de la scène",
-              "en": "Chroniques de la scène"
+              "en": "Stage Chronicles"
             },
             "genre": "cinema",
             "desc": {
@@ -3187,7 +3187,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les heures calmes",
-              "en": "Les heures calmes"
+              "en": "Quiet Hours"
             },
             "genre": "news",
             "desc": {
@@ -3230,7 +3230,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Ciné de minuit",
-              "en": "Ciné de minuit"
+              "en": "Midnight Cinema"
             },
             "genre": "food",
             "desc": {
@@ -3242,7 +3242,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Archives vivantes",
-              "en": "Archives vivantes"
+              "en": "Living Archives"
             },
             "genre": "games",
             "desc": {
@@ -3254,7 +3254,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Voyages immobiles",
-              "en": "Voyages immobiles"
+              "en": "Armchair Journeys"
             },
             "genre": "music",
             "desc": {
@@ -3266,7 +3266,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil nature",
-              "en": "Réveil nature"
+              "en": "Nature Awakens"
             },
             "genre": "culture",
             "desc": {
@@ -3278,7 +3278,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Forme et santé",
-              "en": "Forme et santé"
+              "en": "Fitness and Health"
             },
             "genre": "documentary",
             "desc": {
@@ -3290,7 +3290,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Atelier science",
-              "en": "Atelier science"
+              "en": "Science Workshop"
             },
             "genre": "cinema",
             "desc": {
@@ -3302,7 +3302,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "En famille",
-              "en": "En famille"
+              "en": "Family Time"
             },
             "genre": "news",
             "desc": {
@@ -3314,7 +3314,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le grand questionnaire",
-              "en": "The Big Quiz"
+              "en": "The Great Quiz"
             },
             "genre": "series",
             "desc": {
@@ -3326,7 +3326,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "La revue des sciences",
-              "en": "La revue des sciences"
+              "en": "Science Review"
             },
             "genre": "kids",
             "desc": {
@@ -3338,7 +3338,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Notre planète",
-              "en": "Notre planète"
+              "en": "Our Planet"
             },
             "genre": "food",
             "desc": {
@@ -3350,7 +3350,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Ciné jeunesse",
-              "en": "Ciné jeunesse"
+              "en": "Youth Cinema"
             },
             "genre": "games",
             "desc": {
@@ -3362,7 +3362,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le feuilleton du port",
-              "en": "Le feuilleton du port"
+              "en": "The Harbour Serial"
             },
             "genre": "music",
             "desc": {
@@ -3410,7 +3410,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Les nuits du cinéma",
-              "en": "Les nuits du cinéma"
+              "en": "Nights at the Movies"
             },
             "genre": "news",
             "desc": {
@@ -3422,7 +3422,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Collection patrimoine",
-              "en": "Collection patrimoine"
+              "en": "Heritage Collection"
             },
             "genre": "series",
             "desc": {
@@ -3442,7 +3442,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les ondes silencieuses",
-              "en": "Les ondes silencieuses"
+              "en": "Silent Airwaves"
             },
             "genre": "games",
             "desc": {
@@ -3454,7 +3454,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Séries d’antan",
-              "en": "Séries d’antan"
+              "en": "Series of Yesteryear"
             },
             "genre": "music",
             "desc": {
@@ -3466,7 +3466,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoire des villes",
-              "en": "Histoire des villes"
+              "en": "History of Cities"
             },
             "genre": "culture",
             "desc": {
@@ -3478,7 +3478,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "La grande traversée",
-              "en": "La grande traversée"
+              "en": "The Great Crossing"
             },
             "genre": "documentary",
             "desc": {
@@ -3490,7 +3490,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Premières notes",
-              "en": "Premières notes"
+              "en": "First Notes"
             },
             "genre": "cinema",
             "desc": {
@@ -3502,7 +3502,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Cartoons du matin",
-              "en": "Cartoons du matin"
+              "en": "Morning Cartoons"
             },
             "genre": "news",
             "desc": {
@@ -3514,7 +3514,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Musique à la carte",
-              "en": "Musique à la carte"
+              "en": "Music by Request"
             },
             "genre": "series",
             "desc": {
@@ -3526,7 +3526,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Dossiers ouverts",
-              "en": "Dossiers ouverts"
+              "en": "Open Cases"
             },
             "genre": "kids",
             "desc": {
@@ -3538,7 +3538,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture express",
-              "en": "Culture express"
+              "en": "Culture Express"
             },
             "genre": "food",
             "desc": {
@@ -3550,7 +3550,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Atelier des images",
-              "en": "Atelier des images"
+              "en": "Image Workshop"
             },
             "genre": "games",
             "desc": {
@@ -3562,7 +3562,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La grande époque",
-              "en": "La grande époque"
+              "en": "The Grand Era"
             },
             "genre": "music",
             "desc": {
@@ -3574,7 +3574,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le salon du livre",
-              "en": "Le salon du livre"
+              "en": "Book Salon"
             },
             "genre": "culture",
             "desc": {
@@ -3586,7 +3586,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le monde à table",
-              "en": "Le monde à table"
+              "en": "The World at the Table"
             },
             "genre": "documentary",
             "desc": {
@@ -3598,7 +3598,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "À hauteur d’homme",
-              "en": "À hauteur d’homme"
+              "en": "At Human Height"
             },
             "genre": "cinema",
             "desc": {
@@ -3610,7 +3610,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Documentaire du soir",
-              "en": "Documentaire du soir"
+              "en": "Documentary Evening"
             },
             "genre": "news",
             "desc": {
@@ -3622,7 +3622,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Concert intime",
-              "en": "Concert intime"
+              "en": "Intimate Concert"
             },
             "genre": "series",
             "desc": {
@@ -3634,7 +3634,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Fréquence nocturne",
-              "en": "Fréquence nocturne"
+              "en": "Night Frequency"
             },
             "genre": "kids",
             "desc": {
@@ -3677,7 +3677,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Histoires de nuit",
-              "en": "Histoires de nuit"
+              "en": "Night Stories"
             },
             "genre": "kids",
             "desc": {
@@ -3689,7 +3689,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "food",
             "desc": {
@@ -3701,7 +3701,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les routes du monde",
-              "en": "Les routes du monde"
+              "en": "Roads of the World"
             },
             "genre": "games",
             "desc": {
@@ -3713,7 +3713,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premiers regards",
-              "en": "Premiers regards"
+              "en": "First Glimpses"
             },
             "genre": "music",
             "desc": {
@@ -3749,7 +3749,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La maison des idées",
-              "en": "La maison des idées"
+              "en": "House of Ideas"
             },
             "genre": "cinema",
             "desc": {
@@ -3761,7 +3761,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le jeu des voisins",
-              "en": "The Neighbours’ Game"
+              "en": "The Neighbours' Game"
             },
             "genre": "news",
             "desc": {
@@ -3809,7 +3809,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au fil du temps",
-              "en": "Au fil du temps"
+              "en": "Through Time"
             },
             "genre": "games",
             "desc": {
@@ -3869,7 +3869,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le débat tardif",
-              "en": "Le débat tardif"
+              "en": "The Late Debate"
             },
             "genre": "news",
             "desc": {
@@ -3889,7 +3889,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musique en veille",
-              "en": "Musique en veille"
+              "en": "Music on Standby"
             },
             "genre": "food",
             "desc": {
@@ -3901,7 +3901,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Lectures à voix basse",
-              "en": "Lectures à voix basse"
+              "en": "Soft-Spoken Readings"
             },
             "genre": "games",
             "desc": {
@@ -3913,7 +3913,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Planète discrète",
-              "en": "Planète discrète"
+              "en": "Quiet Planet"
             },
             "genre": "music",
             "desc": {
@@ -3925,7 +3925,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "L’heure bleue",
-              "en": "L’heure bleue"
+              "en": "The Blue Hour"
             },
             "genre": "culture",
             "desc": {
@@ -3937,7 +3937,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Matin pratique",
-              "en": "Matin pratique"
+              "en": "Practical Mornings"
             },
             "genre": "documentary",
             "desc": {
@@ -3949,7 +3949,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Carnets de cuisine",
-              "en": "Carnets de cuisine"
+              "en": "Kitchen Notebooks"
             },
             "genre": "cinema",
             "desc": {
@@ -3961,7 +3961,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Marchés et saisons",
-              "en": "Marchés et saisons"
+              "en": "Markets and Seasons"
             },
             "genre": "news",
             "desc": {
@@ -3973,7 +3973,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le bureau des curiosités",
-              "en": "Le bureau des curiosités"
+              "en": "Curiosity Desk"
             },
             "genre": "series",
             "desc": {
@@ -3985,7 +3985,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition de midi",
-              "en": "Édition de midi"
+              "en": "Midday Edition"
             },
             "genre": "kids",
             "desc": {
@@ -4009,7 +4009,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Jardins de quartier",
-              "en": "Jardins de quartier"
+              "en": "Neighbourhood Gardens"
             },
             "genre": "games",
             "desc": {
@@ -4021,7 +4021,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au quotidien",
-              "en": "Au quotidien"
+              "en": "Everyday Life"
             },
             "genre": "music",
             "desc": {
@@ -4069,7 +4069,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Chroniques de la scène",
-              "en": "Chroniques de la scène"
+              "en": "Stage Chronicles"
             },
             "genre": "news",
             "desc": {
@@ -4081,7 +4081,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les heures calmes",
-              "en": "Les heures calmes"
+              "en": "Quiet Hours"
             },
             "genre": "series",
             "desc": {
@@ -4124,7 +4124,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Ciné de minuit",
-              "en": "Ciné de minuit"
+              "en": "Midnight Cinema"
             },
             "genre": "games",
             "desc": {
@@ -4136,7 +4136,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Archives vivantes",
-              "en": "Archives vivantes"
+              "en": "Living Archives"
             },
             "genre": "music",
             "desc": {
@@ -4148,7 +4148,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Voyages immobiles",
-              "en": "Voyages immobiles"
+              "en": "Armchair Journeys"
             },
             "genre": "culture",
             "desc": {
@@ -4160,7 +4160,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil nature",
-              "en": "Réveil nature"
+              "en": "Nature Awakens"
             },
             "genre": "documentary",
             "desc": {
@@ -4172,7 +4172,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Forme et santé",
-              "en": "Forme et santé"
+              "en": "Fitness and Health"
             },
             "genre": "cinema",
             "desc": {
@@ -4184,7 +4184,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Atelier science",
-              "en": "Atelier science"
+              "en": "Science Workshop"
             },
             "genre": "news",
             "desc": {
@@ -4196,7 +4196,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "En famille",
-              "en": "En famille"
+              "en": "Family Time"
             },
             "genre": "series",
             "desc": {
@@ -4208,7 +4208,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le grand questionnaire",
-              "en": "The Big Quiz"
+              "en": "The Great Quiz"
             },
             "genre": "kids",
             "desc": {
@@ -4220,7 +4220,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "La revue des sciences",
-              "en": "La revue des sciences"
+              "en": "Science Review"
             },
             "genre": "food",
             "desc": {
@@ -4232,7 +4232,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Notre planète",
-              "en": "Notre planète"
+              "en": "Our Planet"
             },
             "genre": "games",
             "desc": {
@@ -4244,7 +4244,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Ciné jeunesse",
-              "en": "Ciné jeunesse"
+              "en": "Youth Cinema"
             },
             "genre": "music",
             "desc": {
@@ -4256,7 +4256,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le feuilleton du port",
-              "en": "Le feuilleton du port"
+              "en": "The Harbour Serial"
             },
             "genre": "culture",
             "desc": {
@@ -4304,7 +4304,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Les nuits du cinéma",
-              "en": "Les nuits du cinéma"
+              "en": "Nights at the Movies"
             },
             "genre": "series",
             "desc": {
@@ -4316,7 +4316,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Collection patrimoine",
-              "en": "Collection patrimoine"
+              "en": "Heritage Collection"
             },
             "genre": "kids",
             "desc": {
@@ -4336,7 +4336,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les ondes silencieuses",
-              "en": "Les ondes silencieuses"
+              "en": "Silent Airwaves"
             },
             "genre": "music",
             "desc": {
@@ -4348,7 +4348,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Séries d’antan",
-              "en": "Séries d’antan"
+              "en": "Series of Yesteryear"
             },
             "genre": "culture",
             "desc": {
@@ -4360,7 +4360,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoire des villes",
-              "en": "Histoire des villes"
+              "en": "History of Cities"
             },
             "genre": "documentary",
             "desc": {
@@ -4372,7 +4372,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "La grande traversée",
-              "en": "La grande traversée"
+              "en": "The Great Crossing"
             },
             "genre": "cinema",
             "desc": {
@@ -4384,7 +4384,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Premières notes",
-              "en": "Premières notes"
+              "en": "First Notes"
             },
             "genre": "news",
             "desc": {
@@ -4396,7 +4396,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Cartoons du matin",
-              "en": "Cartoons du matin"
+              "en": "Morning Cartoons"
             },
             "genre": "series",
             "desc": {
@@ -4408,7 +4408,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Musique à la carte",
-              "en": "Musique à la carte"
+              "en": "Music by Request"
             },
             "genre": "kids",
             "desc": {
@@ -4420,7 +4420,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Dossiers ouverts",
-              "en": "Dossiers ouverts"
+              "en": "Open Cases"
             },
             "genre": "food",
             "desc": {
@@ -4432,7 +4432,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture express",
-              "en": "Culture express"
+              "en": "Culture Express"
             },
             "genre": "games",
             "desc": {
@@ -4444,7 +4444,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Atelier des images",
-              "en": "Atelier des images"
+              "en": "Image Workshop"
             },
             "genre": "music",
             "desc": {
@@ -4456,7 +4456,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La grande époque",
-              "en": "La grande époque"
+              "en": "The Grand Era"
             },
             "genre": "culture",
             "desc": {
@@ -4468,7 +4468,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le salon du livre",
-              "en": "Le salon du livre"
+              "en": "Book Salon"
             },
             "genre": "documentary",
             "desc": {
@@ -4480,7 +4480,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le monde à table",
-              "en": "Le monde à table"
+              "en": "The World at the Table"
             },
             "genre": "cinema",
             "desc": {
@@ -4492,7 +4492,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "À hauteur d’homme",
-              "en": "À hauteur d’homme"
+              "en": "At Human Height"
             },
             "genre": "news",
             "desc": {
@@ -4504,7 +4504,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Documentaire du soir",
-              "en": "Documentaire du soir"
+              "en": "Documentary Evening"
             },
             "genre": "series",
             "desc": {
@@ -4516,7 +4516,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Concert intime",
-              "en": "Concert intime"
+              "en": "Intimate Concert"
             },
             "genre": "kids",
             "desc": {
@@ -4528,7 +4528,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Fréquence nocturne",
-              "en": "Fréquence nocturne"
+              "en": "Night Frequency"
             },
             "genre": "food",
             "desc": {
@@ -4571,7 +4571,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Les marées de la nuit",
-              "en": "Les marées de la nuit"
+              "en": "Night Tides"
             },
             "genre": "food",
             "desc": {
@@ -4583,7 +4583,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Films sans frontières",
-              "en": "Films sans frontières"
+              "en": "Films Without Borders"
             },
             "genre": "games",
             "desc": {
@@ -4595,7 +4595,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Histoires en images",
-              "en": "Histoires en images"
+              "en": "Stories in Pictures"
             },
             "genre": "music",
             "desc": {
@@ -4607,7 +4607,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Samedis matin",
-              "en": "Samedis matin"
+              "en": "Saturday Mornings"
             },
             "genre": "culture",
             "desc": {
@@ -4619,7 +4619,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Les dessins du kiosque",
-              "en": "Les dessins du kiosque"
+              "en": "Cartoons from the Kiosk"
             },
             "genre": "documentary",
             "desc": {
@@ -4631,7 +4631,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Club jeunesse",
-              "en": "Club jeunesse"
+              "en": "Youth Club"
             },
             "genre": "cinema",
             "desc": {
@@ -4643,7 +4643,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Escapade en France",
-              "en": "Escapade en France"
+              "en": "Escape to France"
             },
             "genre": "news",
             "desc": {
@@ -4655,7 +4655,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "La table du week-end",
-              "en": "La table du week-end"
+              "en": "Weekend Table"
             },
             "genre": "series",
             "desc": {
@@ -4679,7 +4679,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Le grand marché",
-              "en": "Le grand marché"
+              "en": "The Big Market"
             },
             "genre": "food",
             "desc": {
@@ -4691,7 +4691,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La course des villages",
-              "en": "La course des villages"
+              "en": "Village Race"
             },
             "genre": "games",
             "desc": {
@@ -4703,7 +4703,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Au théâtre",
-              "en": "Au théâtre"
+              "en": "At the Theatre"
             },
             "genre": "music",
             "desc": {
@@ -4715,7 +4715,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Panorama sportif",
-              "en": "Panorama sportif"
+              "en": "Sports Panorama"
             },
             "genre": "culture",
             "desc": {
@@ -4727,7 +4727,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "Au cœur des familles",
-              "en": "Au cœur des familles"
+              "en": "At the Heart of Families"
             },
             "genre": "documentary",
             "desc": {
@@ -4739,7 +4739,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Le festival des jeux",
-              "en": "Le festival des jeux"
+              "en": "Games Festival"
             },
             "genre": "cinema",
             "desc": {
@@ -4751,7 +4751,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Cinéma du samedi",
-              "en": "Cinéma du samedi"
+              "en": "Saturday Night Cinema"
             },
             "genre": "news",
             "desc": {
@@ -4763,7 +4763,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Nuits de fête",
-              "en": "Nuits de fête"
+              "en": "Party Nights"
             },
             "genre": "series",
             "desc": {
@@ -4783,7 +4783,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Jazz de nuit",
-              "en": "Jazz de nuit"
+              "en": "Night Jazz"
             },
             "genre": "games",
             "desc": {
@@ -4795,7 +4795,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Carnets d'ailleurs",
-              "en": "Carnets d'ailleurs"
+              "en": "Notes from Afar"
             },
             "genre": "music",
             "desc": {
@@ -4807,7 +4807,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Séries en rafale",
-              "en": "Séries en rafale"
+              "en": "Series Marathon"
             },
             "genre": "culture",
             "desc": {
@@ -4819,7 +4819,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Réveil gourmand",
-              "en": "Réveil gourmand"
+              "en": "A Delicious Awakening"
             },
             "genre": "documentary",
             "desc": {
@@ -4831,7 +4831,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "La cuisine du marché",
-              "en": "La cuisine du marché"
+              "en": "Market Kitchen"
             },
             "genre": "cinema",
             "desc": {
@@ -4843,7 +4843,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Le jardin des enfants",
-              "en": "Le jardin des enfants"
+              "en": "Children's Garden"
             },
             "genre": "news",
             "desc": {
@@ -4855,7 +4855,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "La route des saveurs",
-              "en": "La route des saveurs"
+              "en": "Flavour Trail"
             },
             "genre": "series",
             "desc": {
@@ -4867,7 +4867,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le défi des chefs",
-              "en": "Le défi des chefs"
+              "en": "Chefs' Challenge"
             },
             "genre": "kids",
             "desc": {
@@ -4879,7 +4879,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Infos week-end",
-              "en": "Infos week-end"
+              "en": "Weekend News"
             },
             "genre": "food",
             "desc": {
@@ -4891,7 +4891,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Gourmandises",
-              "en": "Gourmandises"
+              "en": "Sweet Treats"
             },
             "genre": "games",
             "desc": {
@@ -4903,7 +4903,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Art et maison",
-              "en": "Art et maison"
+              "en": "Art and Home"
             },
             "genre": "music",
             "desc": {
@@ -4915,7 +4915,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "La visite guidée",
-              "en": "La visite guidée"
+              "en": "Guided Tour"
             },
             "genre": "culture",
             "desc": {
@@ -4927,7 +4927,7 @@ export const magazinePages = [
             "time": "18:55",
             "title": {
               "fr": "Météo du week-end",
-              "en": "Météo du week-end"
+              "en": "Weekend Weather"
             },
             "genre": "documentary",
             "desc": {
@@ -4939,7 +4939,7 @@ export const magazinePages = [
             "time": "19:10",
             "title": {
               "fr": "Les cuisines du monde",
-              "en": "Les cuisines du monde"
+              "en": "World Kitchens"
             },
             "genre": "cinema",
             "desc": {
@@ -4951,7 +4951,7 @@ export const magazinePages = [
             "time": "19:45",
             "title": {
               "fr": "Le dîner des étoiles",
-              "en": "Le dîner des étoiles"
+              "en": "Dinner with the Stars"
             },
             "genre": "news",
             "desc": {
@@ -4963,7 +4963,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Concert du samedi",
-              "en": "Concert du samedi"
+              "en": "Saturday Concert"
             },
             "genre": "series",
             "desc": {
@@ -4975,7 +4975,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Nuit gourmande",
-              "en": "Nuit gourmande"
+              "en": "Gourmet Night"
             },
             "genre": "kids",
             "desc": {
@@ -5018,7 +5018,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Nocturne cinéma",
-              "en": "Nocturne cinéma"
+              "en": "Cinema Nocturne"
             },
             "genre": "music",
             "desc": {
@@ -5030,7 +5030,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Les années oubliées",
-              "en": "Les années oubliées"
+              "en": "Forgotten Years"
             },
             "genre": "culture",
             "desc": {
@@ -5042,7 +5042,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Nature sauvage",
-              "en": "Nature sauvage"
+              "en": "Wild Nature"
             },
             "genre": "documentary",
             "desc": {
@@ -5054,7 +5054,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Soleil levant",
-              "en": "Soleil levant"
+              "en": "Sunrise"
             },
             "genre": "cinema",
             "desc": {
@@ -5066,7 +5066,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Secrets d'archives",
-              "en": "Secrets d'archives"
+              "en": "Archive Secrets"
             },
             "genre": "news",
             "desc": {
@@ -5078,7 +5078,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Laboratoire junior",
-              "en": "Laboratoire junior"
+              "en": "Junior Laboratory"
             },
             "genre": "series",
             "desc": {
@@ -5090,7 +5090,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Dessins animés",
-              "en": "Dessins animés"
+              "en": "Cartoons"
             },
             "genre": "kids",
             "desc": {
@@ -5102,7 +5102,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Explorateurs",
-              "en": "Explorateurs"
+              "en": "Explorers"
             },
             "genre": "food",
             "desc": {
@@ -5114,7 +5114,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Info Monde",
-              "en": "Info Monde"
+              "en": "World News"
             },
             "genre": "games",
             "desc": {
@@ -5126,7 +5126,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Histoires de famille",
-              "en": "Histoires de famille"
+              "en": "Family Stories"
             },
             "genre": "music",
             "desc": {
@@ -5138,7 +5138,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Les grands espaces",
-              "en": "Les grands espaces"
+              "en": "Great Wide Spaces"
             },
             "genre": "culture",
             "desc": {
@@ -5150,7 +5150,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Lumières sur la ville",
-              "en": "Lumières sur la ville"
+              "en": "City Lights"
             },
             "genre": "documentary",
             "desc": {
@@ -5162,7 +5162,7 @@ export const magazinePages = [
             "time": "18:40",
             "title": {
               "fr": "Santé du samedi",
-              "en": "Santé du samedi"
+              "en": "Saturday Health"
             },
             "genre": "cinema",
             "desc": {
@@ -5174,7 +5174,7 @@ export const magazinePages = [
             "time": "19:20",
             "title": {
               "fr": "Films cultes",
-              "en": "Films cultes"
+              "en": "Cult Films"
             },
             "genre": "news",
             "desc": {
@@ -5186,7 +5186,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Le polar du soir",
-              "en": "Le polar du soir"
+              "en": "Evening Crime Drama"
             },
             "genre": "series",
             "desc": {
@@ -5198,7 +5198,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Documentaires inédits",
-              "en": "Documentaires inédits"
+              "en": "New Documentaries"
             },
             "genre": "kids",
             "desc": {
@@ -5210,7 +5210,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Écran libre",
-              "en": "Écran libre"
+              "en": "Open Screen"
             },
             "genre": "food",
             "desc": {
@@ -5230,7 +5230,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Concert de nuit",
-              "en": "Concert de nuit"
+              "en": "Night Concert"
             },
             "genre": "culture",
             "desc": {
@@ -5242,7 +5242,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Théâtre à la radio",
-              "en": "Théâtre à la radio"
+              "en": "Radio Theatre"
             },
             "genre": "documentary",
             "desc": {
@@ -5254,7 +5254,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Les musées parlent",
-              "en": "Les musées parlent"
+              "en": "Museums Speak"
             },
             "genre": "cinema",
             "desc": {
@@ -5266,7 +5266,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Aube musicale",
-              "en": "Aube musicale"
+              "en": "Musical Dawn"
             },
             "genre": "news",
             "desc": {
@@ -5278,7 +5278,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Archives du rire",
-              "en": "Archives du rire"
+              "en": "Comedy Archives"
             },
             "genre": "series",
             "desc": {
@@ -5290,7 +5290,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Scène ouverte",
-              "en": "Scène ouverte"
+              "en": "Open Stage"
             },
             "genre": "kids",
             "desc": {
@@ -5302,7 +5302,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Les jeunes talents",
-              "en": "Les jeunes talents"
+              "en": "Young Talents"
             },
             "genre": "food",
             "desc": {
@@ -5314,7 +5314,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "La grande interview",
-              "en": "La grande interview"
+              "en": "The Big Interview"
             },
             "genre": "games",
             "desc": {
@@ -5326,7 +5326,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Culture du samedi",
-              "en": "Culture du samedi"
+              "en": "Saturday Culture"
             },
             "genre": "music",
             "desc": {
@@ -5338,7 +5338,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Mélodies en liberté",
-              "en": "Mélodies en liberté"
+              "en": "Melodies Unbound"
             },
             "genre": "culture",
             "desc": {
@@ -5350,7 +5350,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Les métiers d'art",
-              "en": "Les métiers d'art"
+              "en": "Craftsmanship"
             },
             "genre": "documentary",
             "desc": {
@@ -5362,7 +5362,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Voyage en images",
-              "en": "Voyage en images"
+              "en": "Travel in Pictures"
             },
             "genre": "cinema",
             "desc": {
@@ -5374,7 +5374,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Actualités culturelles",
-              "en": "Actualités culturelles"
+              "en": "Cultural News"
             },
             "genre": "news",
             "desc": {
@@ -5386,7 +5386,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "Magazine des arts",
-              "en": "Magazine des arts"
+              "en": "Arts Magazine"
             },
             "genre": "series",
             "desc": {
@@ -5398,7 +5398,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "La nuit des étoiles",
-              "en": "La nuit des étoiles"
+              "en": "Night of Stars"
             },
             "genre": "kids",
             "desc": {
@@ -5410,7 +5410,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Cabaret du soir",
-              "en": "Cabaret du soir"
+              "en": "Evening Cabaret"
             },
             "genre": "food",
             "desc": {
@@ -5422,7 +5422,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Dernière séance",
-              "en": "Dernière séance"
+              "en": "Final Screening"
             },
             "genre": "games",
             "desc": {
@@ -5465,7 +5465,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Le cinéma après minuit",
-              "en": "Le cinéma après minuit"
+              "en": "Cinema After Midnight"
             },
             "genre": "games",
             "desc": {
@@ -5477,7 +5477,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "La nuit raconte",
-              "en": "La nuit raconte"
+              "en": "Nighttime Stories"
             },
             "genre": "music",
             "desc": {
@@ -5489,7 +5489,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Récits du passé",
-              "en": "Récits du passé"
+              "en": "Tales from the Past"
             },
             "genre": "culture",
             "desc": {
@@ -5501,7 +5501,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Aube du dimanche",
-              "en": "Aube du dimanche"
+              "en": "Sunday Dawn"
             },
             "genre": "documentary",
             "desc": {
@@ -5513,7 +5513,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Le jardin animé",
-              "en": "Le jardin animé"
+              "en": "The Animated Garden"
             },
             "genre": "cinema",
             "desc": {
@@ -5525,7 +5525,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Petits mondes",
-              "en": "Petits mondes"
+              "en": "Little Worlds"
             },
             "genre": "news",
             "desc": {
@@ -5537,7 +5537,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Les chemins de France",
-              "en": "Les chemins de France"
+              "en": "Paths Across France"
             },
             "genre": "series",
             "desc": {
@@ -5549,7 +5549,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "La maison du dimanche",
-              "en": "La maison du dimanche"
+              "en": "Sunday Home"
             },
             "genre": "kids",
             "desc": {
@@ -5573,7 +5573,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Portraits de quartier",
-              "en": "Portraits de quartier"
+              "en": "Neighbourhood Portraits"
             },
             "genre": "games",
             "desc": {
@@ -5585,7 +5585,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "La vie sauvage",
-              "en": "La vie sauvage"
+              "en": "Wild Life"
             },
             "genre": "music",
             "desc": {
@@ -5597,7 +5597,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "La balade des villes",
-              "en": "La balade des villes"
+              "en": "City Walks"
             },
             "genre": "culture",
             "desc": {
@@ -5621,7 +5621,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "Une semaine en images",
-              "en": "Une semaine en images"
+              "en": "The Week in Pictures"
             },
             "genre": "cinema",
             "desc": {
@@ -5645,7 +5645,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Dimanche spectacle",
-              "en": "Dimanche spectacle"
+              "en": "Sunday Show"
             },
             "genre": "series",
             "desc": {
@@ -5657,7 +5657,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Regards de minuit",
-              "en": "Regards de minuit"
+              "en": "Midnight Glances"
             },
             "genre": "kids",
             "desc": {
@@ -5677,7 +5677,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Musiques tranquilles",
-              "en": "Musiques tranquilles"
+              "en": "Quiet Music"
             },
             "genre": "music",
             "desc": {
@@ -5689,7 +5689,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Saveurs du monde",
-              "en": "Saveurs du monde"
+              "en": "World Flavours"
             },
             "genre": "culture",
             "desc": {
@@ -5701,7 +5701,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "À table autrefois",
-              "en": "À table autrefois"
+              "en": "Dining in the Past"
             },
             "genre": "documentary",
             "desc": {
@@ -5713,7 +5713,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Premières recettes",
-              "en": "Premières recettes"
+              "en": "First Recipes"
             },
             "genre": "cinema",
             "desc": {
@@ -5725,7 +5725,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Dimanche gourmand",
-              "en": "Dimanche gourmand"
+              "en": "Sunday Gourmet"
             },
             "genre": "news",
             "desc": {
@@ -5737,7 +5737,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Les chefs en herbe",
-              "en": "Les chefs en herbe"
+              "en": "Junior Chefs"
             },
             "genre": "series",
             "desc": {
@@ -5749,7 +5749,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Balades culinaires",
-              "en": "Balades culinaires"
+              "en": "Culinary Walks"
             },
             "genre": "kids",
             "desc": {
@@ -5761,7 +5761,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Le brunch des voisins",
-              "en": "Le brunch des voisins"
+              "en": "Neighbourhood Brunch"
             },
             "genre": "food",
             "desc": {
@@ -5773,7 +5773,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Infos du dimanche",
-              "en": "Infos du dimanche"
+              "en": "Sunday News"
             },
             "genre": "games",
             "desc": {
@@ -5785,7 +5785,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Cuisine de famille",
-              "en": "Cuisine de famille"
+              "en": "Family Cooking"
             },
             "genre": "music",
             "desc": {
@@ -5797,7 +5797,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Gastronomie locale",
-              "en": "Gastronomie locale"
+              "en": "Local Gastronomy"
             },
             "genre": "culture",
             "desc": {
@@ -5809,7 +5809,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Le marché des saveurs",
-              "en": "Le marché des saveurs"
+              "en": "Flavour Market"
             },
             "genre": "documentary",
             "desc": {
@@ -5821,7 +5821,7 @@ export const magazinePages = [
             "time": "18:55",
             "title": {
               "fr": "Météo et jardins",
-              "en": "Météo et jardins"
+              "en": "Weather and Gardens"
             },
             "genre": "cinema",
             "desc": {
@@ -5833,7 +5833,7 @@ export const magazinePages = [
             "time": "19:10",
             "title": {
               "fr": "Délices du dimanche",
-              "en": "Délices du dimanche"
+              "en": "Sunday Delights"
             },
             "genre": "news",
             "desc": {
@@ -5845,7 +5845,7 @@ export const magazinePages = [
             "time": "19:45",
             "title": {
               "fr": "Le banquet",
-              "en": "Le banquet"
+              "en": "The Banquet"
             },
             "genre": "series",
             "desc": {
@@ -5857,7 +5857,7 @@ export const magazinePages = [
             "time": "21:05",
             "title": {
               "fr": "Musique & cuisine",
-              "en": "Musique & cuisine"
+              "en": "Music and Food"
             },
             "genre": "kids",
             "desc": {
@@ -5869,7 +5869,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Le dernier service",
-              "en": "Le dernier service"
+              "en": "Last Service"
             },
             "genre": "food",
             "desc": {
@@ -5912,7 +5912,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Cinéma du silence",
-              "en": "Cinéma du silence"
+              "en": "Silent Cinema"
             },
             "genre": "culture",
             "desc": {
@@ -5936,7 +5936,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Récits documentaires",
-              "en": "Récits documentaires"
+              "en": "Documentary Stories"
             },
             "genre": "cinema",
             "desc": {
@@ -5948,7 +5948,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Nature en éveil",
-              "en": "Nature en éveil"
+              "en": "Nature Awakens"
             },
             "genre": "news",
             "desc": {
@@ -5960,7 +5960,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Histoires d'animaux",
-              "en": "Histoires d'animaux"
+              "en": "Animal Stories"
             },
             "genre": "series",
             "desc": {
@@ -5972,7 +5972,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Planète enfants",
-              "en": "Planète enfants"
+              "en": "Planet Kids"
             },
             "genre": "kids",
             "desc": {
@@ -5984,7 +5984,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Le monde en couleurs",
-              "en": "Le monde en couleurs"
+              "en": "World in Colour"
             },
             "genre": "food",
             "desc": {
@@ -5996,7 +5996,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "Voyageons ensemble",
-              "en": "Voyageons ensemble"
+              "en": "Let's Travel"
             },
             "genre": "games",
             "desc": {
@@ -6008,7 +6008,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Édition mondiale",
-              "en": "Édition mondiale"
+              "en": "World Edition"
             },
             "genre": "music",
             "desc": {
@@ -6020,7 +6020,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "La grande découverte",
-              "en": "La grande découverte"
+              "en": "The Great Discovery"
             },
             "genre": "culture",
             "desc": {
@@ -6032,7 +6032,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Secrets du vivant",
-              "en": "Secrets du vivant"
+              "en": "Secrets of Life"
             },
             "genre": "documentary",
             "desc": {
@@ -6044,7 +6044,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Science du dimanche",
-              "en": "Science du dimanche"
+              "en": "Sunday Science"
             },
             "genre": "cinema",
             "desc": {
@@ -6056,7 +6056,7 @@ export const magazinePages = [
             "time": "18:40",
             "title": {
               "fr": "Questions du monde",
-              "en": "Questions du monde"
+              "en": "Questions of the World"
             },
             "genre": "news",
             "desc": {
@@ -6092,7 +6092,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Le film du patrimoine",
-              "en": "Le film du patrimoine"
+              "en": "Heritage Film"
             },
             "genre": "food",
             "desc": {
@@ -6104,7 +6104,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "Les nuits d'archives",
-              "en": "Les nuits d'archives"
+              "en": "Archive Nights"
             },
             "genre": "games",
             "desc": {
@@ -6124,7 +6124,7 @@ export const magazinePages = [
             "time": "00:00",
             "title": {
               "fr": "Rythmes nocturnes",
-              "en": "Rythmes nocturnes"
+              "en": "Night Rhythms"
             },
             "genre": "documentary",
             "desc": {
@@ -6136,7 +6136,7 @@ export const magazinePages = [
             "time": "01:30",
             "title": {
               "fr": "Le théâtre vivant",
-              "en": "Le théâtre vivant"
+              "en": "Living Theatre"
             },
             "genre": "cinema",
             "desc": {
@@ -6148,7 +6148,7 @@ export const magazinePages = [
             "time": "03:00",
             "title": {
               "fr": "Chansons d'autrefois",
-              "en": "Chansons d'autrefois"
+              "en": "Songs of the Past"
             },
             "genre": "news",
             "desc": {
@@ -6160,7 +6160,7 @@ export const magazinePages = [
             "time": "05:00",
             "title": {
               "fr": "Matin des arts",
-              "en": "Matin des arts"
+              "en": "Morning Arts"
             },
             "genre": "series",
             "desc": {
@@ -6172,7 +6172,7 @@ export const magazinePages = [
             "time": "06:30",
             "title": {
               "fr": "Les livres du jour",
-              "en": "Les livres du jour"
+              "en": "Today's Books"
             },
             "genre": "kids",
             "desc": {
@@ -6184,7 +6184,7 @@ export const magazinePages = [
             "time": "08:00",
             "title": {
               "fr": "Culture en famille",
-              "en": "Culture en famille"
+              "en": "Culture with Family"
             },
             "genre": "food",
             "desc": {
@@ -6196,7 +6196,7 @@ export const magazinePages = [
             "time": "09:30",
             "title": {
               "fr": "Atelier du dimanche",
-              "en": "Atelier du dimanche"
+              "en": "Sunday Workshop"
             },
             "genre": "games",
             "desc": {
@@ -6208,7 +6208,7 @@ export const magazinePages = [
             "time": "11:00",
             "title": {
               "fr": "La scène des jeunes",
-              "en": "La scène des jeunes"
+              "en": "Young People's Stage"
             },
             "genre": "music",
             "desc": {
@@ -6220,7 +6220,7 @@ export const magazinePages = [
             "time": "12:00",
             "title": {
               "fr": "Le monde culturel",
-              "en": "Le monde culturel"
+              "en": "Cultural World"
             },
             "genre": "culture",
             "desc": {
@@ -6232,7 +6232,7 @@ export const magazinePages = [
             "time": "13:30",
             "title": {
               "fr": "Rencontres d'artistes",
-              "en": "Rencontres d'artistes"
+              "en": "Artist Encounters"
             },
             "genre": "documentary",
             "desc": {
@@ -6244,7 +6244,7 @@ export const magazinePages = [
             "time": "15:00",
             "title": {
               "fr": "Musées imaginaires",
-              "en": "Musées imaginaires"
+              "en": "Imaginary Museums"
             },
             "genre": "cinema",
             "desc": {
@@ -6256,7 +6256,7 @@ export const magazinePages = [
             "time": "16:30",
             "title": {
               "fr": "Atelier de musique",
-              "en": "Atelier de musique"
+              "en": "Music Workshop"
             },
             "genre": "news",
             "desc": {
@@ -6268,7 +6268,7 @@ export const magazinePages = [
             "time": "18:00",
             "title": {
               "fr": "Le grand entretien",
-              "en": "Le grand entretien"
+              "en": "The Big Conversation"
             },
             "genre": "series",
             "desc": {
@@ -6280,7 +6280,7 @@ export const magazinePages = [
             "time": "19:00",
             "title": {
               "fr": "Les voix de Paris",
-              "en": "Les voix de Paris"
+              "en": "Voices of Paris"
             },
             "genre": "kids",
             "desc": {
@@ -6292,7 +6292,7 @@ export const magazinePages = [
             "time": "20:30",
             "title": {
               "fr": "Concert symphonique",
-              "en": "Concert symphonique"
+              "en": "Symphony Concert"
             },
             "genre": "food",
             "desc": {
@@ -6304,7 +6304,7 @@ export const magazinePages = [
             "time": "22:30",
             "title": {
               "fr": "Contes et légendes",
-              "en": "Contes et légendes"
+              "en": "Tales and Legends"
             },
             "genre": "games",
             "desc": {
@@ -6316,7 +6316,7 @@ export const magazinePages = [
             "time": "23:30",
             "title": {
               "fr": "La nuit des poètes",
-              "en": "La nuit des poètes"
+              "en": "Night of the Poets"
             },
             "genre": "music",
             "desc": {
