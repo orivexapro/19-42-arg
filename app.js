@@ -1,12 +1,16 @@
 import { archiveFiles, magazinePages, emblemTarget, USB_CODE, MATRIX_CODE, MAINTENANCE_CODE, NETWORK, videoArchive } from "./puzzles.js";
 import { evaluateReport } from "./evaluator.js";
+import { renderMagazinePage } from "./magazine.js";
+import { readSave, writeSave } from "./savegame.js";
 import { icons } from "./icons.js";
 import { playIntro, playUsbReveal, createArchiveScene } from "./cinematics.js";
 
 const STORAGE_KEY="arg-19-41-season-one-v2";
 const defaults={lang:"fr",notes:"",report:"",usb:false,emblem:false,matrixUnlocked:false,network:false,cloud:false,magazine:false,cctv:false,kitchen:false,technicianCall:false,technicianDrop:false,cinema:false,airplaneClicks:0,mapUnlocked:false,honduras:false,easterEgg:false,maintenanceUnlocked:false,submitted:false,introSeen:false,opened:[],layouts:{},muted:false,lastProgressAt:Date.now()};
-const state=Object.assign({},defaults,JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}"));
-const save=()=>localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
+const hadSavedGame=!!localStorage.getItem(STORAGE_KEY);
+const state=readSave(localStorage,STORAGE_KEY,defaults);
+const save=()=>writeSave(localStorage,STORAGE_KEY,state);
+const SUSPEND_KEY=STORAGE_KEY+"-powered-off";
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const layer=$("#window-layer");let z=20,cascade=0,audioContext=null;
 const text={fr:{objective:"OBJECTIF ACTUEL",archives:"Archives locales",notes:"Bloc-notes",usbName:"Clé USB grise",browser:"Navigateur",cloud:"Cloud de Marianne",magazine:"Télé Hebdomadaire",cctv:"Archives vidéo",cinema:"Reconstitutions",reportName:"Rapport final",calculator:"Calculatrice",trash:"Corbeille",settings:"Paramètres",offline:"Réseau indisponible",submit:"Transmettre à la rédaction",duration:"Parcours estimé : environ une heure"},en:{objective:"CURRENT OBJECTIVE",archives:"Local archives",notes:"Notepad",usbName:"Grey USB drive",browser:"Browser",cloud:"Marianne’s cloud",magazine:"Weekly Television",cctv:"Video archives",cinema:"Reconstructions",reportName:"Final report",calculator:"Calculator",trash:"Recycle Bin",settings:"Settings",offline:"Network unavailable",submit:"Send to newsroom",duration:"Estimated playtime: about one hour"}};
@@ -57,7 +61,28 @@ function openBrowser(){if(!state.network){createWindow({id:"browser",title:tr("b
 function openSecretVideo(){openScene("secret",state.lang==="fr"?"ARCHIVE NON INDEXÉE":"UNINDEXED ARCHIVE")}
 function openCloud(){if(!state.network){toast(tr("offline"));return openBrowser()}mark("cloud");const w=createWindow({id:"cloud",title:tr("cloud"),symbol:"cloud",width:820,height:570,content:"<div class='puzzle-head'><h2>NUAGE — MARIANNE DUMAS</h2><p>"+(state.lang==="fr"?"Archive personnelle reconstituée. Dernière synchronisation : 18/10/2029.":"Reconstructed personal archive. Last sync: 18 October 2029.")+"</p></div><div class='cloud-grid'><button class='cloud-card' data-doc='diary'><h3>JOURNAL</h3><p>2019–2029</p></button><button class='cloud-card' data-doc='government'><h3>DOCUMENTS RÉCUPÉRÉS</h3><p>ANCC / RESTREINT</p></button><button class='cloud-card magazine-open'><h3>TÉLÉ HEBDOMADAIRE</h3><p>14–20 OCT. 2029</p></button><button class='cloud-card scene' data-scene='kitchen'><h3>CUISINE_CAM02.rec</h3><p>TV / AUDIO FAIBLE</p></button><button class='cloud-card scene' data-scene='technicianCall'><h3>COULOIR_CAM01.rec</h3><p>INTERVENTION FIBRE</p></button><button class='cloud-card scene' data-scene='technicianDrop'><h3>ENTRÉE_CAM03.rec</h3><p>IMAGE SOMBRE</p></button><button class='cloud-card cctv-open'><h3>VIDÉOSURVEILLANCE</h3><p>RUE DES SAULES</p></button></div>"});$$('[data-doc]',w).forEach(b=>b.onclick=()=>openDocument(b.dataset.doc));$(".magazine-open",w).onclick=openMagazine;$$('.scene',w).forEach(b=>b.onclick=()=>openScene(b.dataset.scene));$(".cctv-open",w).onclick=openCctv}
 
-function openMagazine(){let page=0,zoom=1;const w=createWindow({id:"magazine",title:tr("magazine"),symbol:"magazine",width:860,height:650,content:"<article class='magazine'></article><div class='mag-controls'><button class='secondary prev'>PRÉC.</button><span class='page-count'></span><label>ZOOM <input class='mag-zoom' type='range' min='.75' max='1.5' step='.05' value='1'></label><button class='secondary next'>SUIV.</button></div>"}),sheet=$(".magazine",w),draw=()=>{const p=magazinePages[page];sheet.className="magazine "+p.kind;sheet.style.transform="scale("+zoom+")";sheet.innerHTML="<small>"+p.date+"</small><h1>"+local(p.title)+"</h1><div class='magazine-visual'></div><h2>"+local(p.lead)+"</h2><pre>"+local(p.copy)+"</pre><div class='metadata'>TÉLÉ HEBDOMADAIRE · N° 2841 · PAGE "+(page+1)+"</div>";$(".page-count",w).textContent=(page+1)+" / "+magazinePages.length;if(page===magazinePages.length-1)mark("magazine")};$(".prev",w).onclick=()=>{page=(page-1+magazinePages.length)%magazinePages.length;draw()};$(".next",w).onclick=()=>{page=(page+1)%magazinePages.length;draw()};$(".mag-zoom",w).oninput=e=>{zoom=Number(e.target.value);draw()};draw()}
+function openMagazine(){
+  if(!state.network){toast(tr("offline"));return}
+  let page=0,zoom=1,spread=true;
+  const w=createWindow({id:"magazine",title:tr("magazine"),symbol:"magazine",width:1160,height:780,content:"<div class='mag-reader'><div class='mag-scroll'><div class='mag-spread'></div></div><div class='mag-controls'><button class='secondary prev' aria-label='Previous page'>◀</button><span class='page-count' aria-live='polite'></span><button class='secondary next' aria-label='Next page'>▶</button><button class='secondary spread-toggle'></button><label>ZOOM <input class='mag-zoom' type='range' min='.8' max='1.8' step='.1' value='1'></label></div></div>"});
+  const board=$(".mag-spread",w),scroller=$(".mag-scroll",w);
+  const draw=()=>{
+    const indices=spread?(page===0||page===17?[page]:[page,page+1]):[page];
+    board.className="mag-spread "+(indices.length===2?"double":"single");
+    board.style.setProperty("--mag-zoom",zoom);
+    board.innerHTML=indices.map(i=>renderMagazinePage(magazinePages[i],i,state.lang)).join("");
+    $(".page-count",w).textContent=indices.map(i=>i+1).join("–")+" / "+magazinePages.length;
+    $(".spread-toggle",w).textContent=spread?(state.lang==="fr"?"Page simple":"Single page"):(state.lang==="fr"?"Double page":"Facing pages");
+    $(".prev",w).disabled=page===0;
+    $(".next",w).disabled=page===17;
+    if(indices.includes(17))mark("magazine");
+  };
+  $(".prev",w).onclick=()=>{page=spread?(page===17?15:Math.max(0,page-2)):Math.max(0,page-1);draw();scroller.scrollTop=0};
+  $(".next",w).onclick=()=>{page=spread?(page===0?1:Math.min(17,page+2)):Math.min(17,page+1);draw();scroller.scrollTop=0};
+  $(".spread-toggle",w).onclick=()=>{spread=!spread;if(spread&&page>0&&page<17&&page%2===0)page--;draw()};
+  $(".mag-zoom",w).oninput=e=>{zoom=Number(e.target.value);draw()};
+  draw();
+}
 
 const sceneInfo={cctv:{title:"CAM-EXT-04 · 18/10/2029 19:12",duration:240},kitchen:{title:"CUISINE_CAM02 · 12/10/2029",duration:210},technicianCall:{title:"COULOIR_CAM01 · 02/10/2029",duration:230},technicianDrop:{title:"ENTRÉE_CAM03 · 02/10/2029",duration:210},reconstruction:{title:"RECONSTITUTION PSX · 18/10/2029",duration:240},secret:{title:"ARCHIVE NON INDEXÉE · 19:42",duration:180}};
 function drawScene(id,x,f){const w=x.canvas.width,h=x.canvas.height;x.fillStyle=id==="kitchen"?"#2b241d":id==="technicianCall"||id==="technicianDrop"?"#171b20":"#0b1518";x.fillRect(0,0,w,h);if(id==="cctv"){x.fillStyle="#3c463f";x.fillRect(0,h*.7,w,h*.3);x.fillStyle="#25332d";x.fillRect(w*.68,h*.18,w*.2,h*.52);const px=40+Math.min(f,75)*5;x.fillStyle="#9d7d65";x.beginPath();x.moveTo(px,h*.68);x.lineTo(px+22,h*.35);x.lineTo(px+48,h*.68);x.fill();if(f>92&&f<150){x.fillStyle="#ddd";x.fillRect(0,0,w,h);x.fillStyle="#111";for(let i=0;i<80;i++)x.fillRect(Math.random()*w,Math.random()*h,Math.random()*50,2);if(f>=108&&f<=114){x.fillStyle="#b9a44a";x.font="bold 56px serif";x.fillText("ANCC",w*.42,h*.52)}}}else if(id==="kitchen"){x.fillStyle="#635443";x.fillRect(0,h*.62,w,h*.38);x.fillStyle="#704d35";x.fillRect(60,70,190,125);x.fillStyle="#9ad0d7";x.fillRect(78,88,155,90);const px=390+Math.sin(f/12)*15;x.fillStyle="#bd8062";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+26,h*.32);x.lineTo(px+60,h*.7);x.fill();x.fillStyle="#e37c31";x.fillRect(px+40,h*.62,70,10)}else if(id==="technicianCall"){x.fillStyle="#36434c";x.fillRect(90,40,210,300);x.fillStyle="#79838c";x.fillRect(370,55,145,290);const px=250+Math.sin(f/18)*10;x.fillStyle="#3c4c58";x.beginPath();x.moveTo(px,h*.72);x.lineTo(px+30,h*.27);x.lineTo(px+75,h*.72);x.fill();x.fillStyle="#111";x.fillRect(px+53,h*.31,12,32)}else if(id==="technicianDrop"){x.fillStyle="#202a31";x.fillRect(0,h*.68,w,h*.32);x.fillStyle="#465057";x.fillRect(100,45,180,290);const px=210+Math.min(f,120)*2.5;x.fillStyle="#35434c";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+25,h*.3);x.lineTo(px+65,h*.7);x.fill();if(f>90){x.fillStyle="#171b1d";x.fillRect(430,h*.77,25,15);x.strokeStyle="#7d7139";x.strokeRect(430,h*.77,25,15)}}else{x.fillStyle="#182b4a";x.beginPath();x.moveTo(0,h*.75);x.lineTo(w*.3,h*.2);x.lineTo(w*.5,h*.75);x.fill();x.fillStyle="#74394c";x.fillRect(w*.66,h*.45,110,70);const px=w*.28+Math.sin(f/16)*25;x.fillStyle="#c59a72";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+25,h*.32);x.lineTo(px+65,h*.7);x.fill()}x.fillStyle="#e8eeee";x.font="15px monospace";x.fillText(sceneInfo[id].title,14,24)}
@@ -83,6 +108,29 @@ function runIntro(force=false){const intro=$("#intro");if(state.introSeen&&!forc
 function renderLanguagePanel(){const p=$("#language-panel");p.innerHTML="<header><strong>"+(state.lang==="fr"?"Langue d’affichage":"Display language")+"</strong><small>ARCHIVE OS</small></header><button data-lang='fr' class='"+(state.lang==="fr"?"active":"")+"'><span>FRA</span><b>Français (France)</b><em>✓</em></button><button data-lang='en' class='"+(state.lang==="en"?"active":"")+"'><span>ENG</span><b>English (United Kingdom)</b><em>✓</em></button>";$$('[data-lang]',p).forEach(b=>b.onclick=()=>setLanguage(b.dataset.lang))}
 function setLanguage(lang){state.lang=lang;save();renderDesktop();renderQuickPanel();$("#language-panel").classList.add("hidden");toast(state.lang==="fr"?"Interface en français":"English interface");$$(".window").forEach(w=>{w.dataset.title=w.dataset.title;syncTaskbar()})}
 
-$("#start").onclick=()=>$("#start-menu").classList.toggle("hidden");$("#start-close").onclick=()=>$("#start-menu").classList.add("hidden");$("#start-search").oninput=e=>{$$("#start-apps button").forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase()))};$("#replay-intro").onclick=()=>{$("#desktop").classList.add("hidden");$("#start-menu").classList.add("hidden");runIntro(true)};$("#quick-settings").onclick=()=>{$("#quick-panel").classList.toggle("hidden");$("#language-panel").classList.add("hidden");renderQuickPanel()};$("#language-indicator").onclick=()=>{$("#language-panel").classList.toggle("hidden");$("#quick-panel").classList.add("hidden")};$("#sound").onclick=()=>{state.muted=!state.muted;$("#sound").textContent=state.muted?"🔇":"🔊";save()};$("#reset").onclick=()=>{if(confirm(state.lang==="fr"?"Effacer toute la progression ?":"Erase all progress?")){localStorage.removeItem(STORAGE_KEY);location.reload()}};document.addEventListener("pointerdown",e=>{if(!e.target.closest("#context-menu"))$("#context-menu").classList.add("hidden")});document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#start-menu").classList.add("hidden");$("#quick-panel").classList.add("hidden");$("#language-panel").classList.add("hidden");$("#context-menu").classList.add("hidden")}});
+
+function showPowerScreen(isShutdown){
+  const overlay=$("#save-resume-screen");
+  overlay.classList.remove("hidden");
+  overlay.querySelector("h2").textContent=isShutdown?(state.lang==="fr"?"Ordinateur éteint":"Computer powered off"):(state.lang==="fr"?"Partie sauvegardée":"Saved game");
+  overlay.querySelector("p").textContent=isShutdown?(state.lang==="fr"?"La progression a été enregistrée sur cet appareil.":"Your progress was saved on this device."):(state.lang==="fr"?"Reprendre l’enquête là où vous l’avez laissée.":"Continue your investigation where you left off.");
+  $("#resume-save").textContent=isShutdown?(state.lang==="fr"?"Rallumer et reprendre":"Power on and resume"):(state.lang==="fr"?"Reprendre la partie":"Resume game");
+}
+$("#power-button").onclick=()=>$("#power-menu").classList.toggle("hidden");
+$("#cancel-power").onclick=()=>$("#power-menu").classList.add("hidden");
+$("#save-quit").onclick=()=>{
+  $("#power-menu").classList.add("hidden");
+  state.lastProgressAt=Date.now();
+  if(!save()){toast(state.lang==="fr"?"Impossible d’enregistrer sur cet appareil.":"Unable to save on this device.");return}
+  localStorage.setItem(SUSPEND_KEY,"1");
+  showPowerScreen(true);
+};
+$("#resume-save").onclick=()=>{
+  localStorage.removeItem(SUSPEND_KEY);
+  $("#save-resume-screen").classList.add("hidden");
+  $("#power-menu").classList.add("hidden");
+};
+window.addEventListener("pagehide",()=>save());
+$("#start").onclick=$("#start-menu").classList.toggle("hidden");$("#start-close").onclick=()=>$("#start-menu").classList.add("hidden");$("#start-search").oninput=e=>{$$("#start-apps button").forEach(b=>b.hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase()))};$("#replay-intro").onclick=()=>{$("#desktop").classList.add("hidden");$("#start-menu").classList.add("hidden");runIntro(true)};$("#quick-settings").onclick=()=>{$("#quick-panel").classList.toggle("hidden");$("#language-panel").classList.add("hidden");renderQuickPanel()};$("#language-indicator").onclick=()=>{$("#language-panel").classList.toggle("hidden");$("#quick-panel").classList.add("hidden")};$("#sound").onclick=()=>{state.muted=!state.muted;$("#sound").textContent=state.muted?"🔇":"🔊";save()};$("#reset").onclick=()=>{if(confirm(state.lang==="fr"?"Réinitialiser la partie ? Toutes les notes et les énigmes résolues seront définitivement effacées.":"Reset this game? All notes and solved puzzles will be permanently erased.")){localStorage.removeItem(STORAGE_KEY);localStorage.removeItem(SUSPEND_KEY);location.reload()}};document.addEventListener("pointerdown",e=>{if(!e.target.closest("#context-menu"))$("#context-menu").classList.add("hidden")});document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#start-menu").classList.add("hidden");$("#quick-panel").classList.add("hidden");$("#language-panel").classList.add("hidden");$("#context-menu").classList.add("hidden")}});
 setInterval(()=>{if(Date.now()-(state.lastProgressAt||Date.now())>30*60*1000&&!$(".hint-thought")){const h=document.createElement("div");h.className="hint-thought";h.textContent=state.lang==="fr"?"Je devrais peut-être recouper un élément déjà vu avec un autre outil du bureau…":"Perhaps I should cross-check something I have already seen with another desktop tool…";document.body.appendChild(h);setTimeout(()=>h.remove(),9000)}},60000);
-renderDesktop();renderQuickPanel();$("#sound").textContent=state.muted?"🔇":"🔊";runIntro();
+renderDesktop();renderQuickPanel();$("#sound").textContent=state.muted?"🔇":"🔊";runIntro();if(hadSavedGame&&state.introSeen)showPowerScreen(localStorage.getItem(SUSPEND_KEY)==="1");

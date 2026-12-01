@@ -20,3 +20,18 @@
 .start-menu{left:50%;right:auto;transform:translateX(-50%);bottom:calc(var(--taskbar-h) + 13px);max-width:calc(100vw - 18px)}
 
 #win-notes .window-content{overflow:auto}#win-notes textarea.notes{height:180px;min-height:120px}#win-notes .report-draft{min-height:150px}
+
+/* Start menu footer / power-off. Does not affect the intro, videos or player. */
+.start-footer-controls{display:flex;align-items:center;gap:7px;position:relative}
+.reset-icon{font-size:19px;min-width:31px;height:30px;opacity:.67;padding:0;line-height:1}
+.reset-icon:hover,.reset-icon:focus-visible{opacity:1}
+.power-button{font-size:20px;min-width:34px;height:32px;padding:0;line-height:1}
+.power-menu{position:absolute;bottom:40px;right:0;width:230px;padding:7px;background:#10252d;border:1px solid #67808a;border-radius:9px;box-shadow:0 12px 36px #000b;z-index:850}
+.power-menu button{display:block;width:100%;padding:11px 9px;background:transparent;color:#e9f4f4;border:0;text-align:left;border-radius:5px}
+.power-menu button:hover,.power-menu button:focus-visible{background:#254451}
+.save-resume-screen{position:fixed;inset:0;z-index:6000;background:#01060a;display:grid;place-items:center;color:#e5f0f3;text-align:center;padding:22px}
+.save-resume-card{width:min(420px,95vw);padding:44px 24px;border:1px solid #345365;border-radius:12px;background:radial-gradient(circle at top,#16323e,#050e14 70%)}
+.save-resume-card .power-symbol{font-size:46px;color:#7ac8e2;margin-bottom:12px}
+.save-resume-card h2{font-size:24px;margin:17px 0 6px}
+.save-resume-card p{color:#bbd1da;line-height:1.55}
+.save-resume-card button{margin-top:20px;padding:12px 22px}
