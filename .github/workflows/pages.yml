@@ -30,6 +30,8 @@ jobs:
           mkdir -p _site/assets
           cp index.html app.js intro-player.js cinematics.js evaluator.js icons.js puzzles.js magazine.js savegame.js *.css _site/
           cp -r assets/intro assets/models assets/utils assets/vendor assets/archiveos-wallpaper.png _site/assets/
+      - name: Run game regression tests
+        run: npm test
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
