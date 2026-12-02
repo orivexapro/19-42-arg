@@ -1,7 +1,7 @@
 import { openIntroPlayer } from "./intro-player.js";
-import { archiveFiles, magazinePages, emblemTarget, USB_CODE, MATRIX_CODE, MAINTENANCE_CODE, NETWORK, videoArchive } from "./puzzles.js";
+import { archiveFiles, emblemTarget, USB_CODE, MATRIX_CODE, MAINTENANCE_CODE, NETWORK, videoArchive } from "./puzzles.js";
 import { evaluateReport } from "./evaluator.js";
-import { renderMagazinePage } from "./magazine.js";
+import {TV_SITE_URL,isTvUrl,renderTvSite} from "./telehebdo.js";
 import { readSave, writeSave } from "./savegame.js";
 import { icons } from "./icons.js";
 import { playUsbReveal, createArchiveScene } from "./cinematics.js";
@@ -20,7 +20,7 @@ const tr=k=>text[state.lang][k]||k, local=v=>v[state.lang]||v.fr;
 function toast(message){const n=$("#toast");n.textContent=message;n.classList.add("show");clearTimeout(n._timer);n._timer=setTimeout(()=>n.classList.remove("show"),2300)}
 function mark(key,message){if(!state[key]){state[key]=true;state.lastProgressAt=Date.now();save();renderObjective()}if(message)toast(message)}
 const progress=()=>[state.usb,state.emblem,state.matrixUnlocked,state.network,state.magazine,state.cctv,state.kitchen,state.technicianCall,state.technicianDrop,state.honduras,state.maintenanceUnlocked,state.submitted].filter(Boolean).length;
-function objectiveText(){if(!state.usb)return state.lang==="fr"?"Explorez les archives locales et retrouvez l’accès à la clé de Marianne.":"Explore the local records and recover access to Marianne’s drive.";if(!state.emblem)return state.lang==="fr"?"Recomposez l’emblème institutionnel fragmenté.":"Reassemble the fragmented institutional emblem.";if(!state.matrixUnlocked)return state.lang==="fr"?"Observez la matrice et ouvrez le dossier réseau.":"Observe the matrix and open the network folder.";if(!state.network)return state.lang==="fr"?"Restaurez le Wi‑Fi depuis les paramètres rapides.":"Restore Wi-Fi from quick settings.";if(!state.maintenanceUnlocked)return state.lang==="fr"?"Recoupez le Cloud, le magazine, les vidéos et la maintenance.":"Cross-check the cloud, magazine, videos and maintenance.";return state.lang==="fr"?"Rédigez et transmettez votre rapport à la rédaction.":"Write and send your report to the newsroom."}
+function objectiveText(){if(!state.usb)return state.lang==="fr"?"Explorez les archives locales et retrouvez l’accès à la clé de Marianne.":"Explore the local records and recover access to Marianne’s drive.";if(!state.emblem)return state.lang==="fr"?"Recomposez l’emblème institutionnel fragmenté.":"Reassemble the fragmented institutional emblem.";if(!state.matrixUnlocked)return state.lang==="fr"?"Observez la matrice et ouvrez le dossier réseau.":"Observe the matrix and open the network folder.";if(!state.network)return state.lang==="fr"?"Restaurez le Wi‑Fi depuis les paramètres rapides.":"Restore Wi-Fi from quick settings.";if(!state.maintenanceUnlocked)return state.lang==="fr"?"Recoupez le Cloud, les programmes TV, les vidéos et la maintenance.":"Cross-check the cloud, TV listings, videos and maintenance.";return state.lang==="fr"?"Rédigez et transmettez votre rapport à la rédaction.":"Write and send your report to the newsroom."}
 function renderObjective(){const n=$("#objective");if(n)n.innerHTML="<strong>"+tr("objective")+" · "+progress()+"/12</strong><p>"+objectiveText()+"</p><progress max='12' value='"+progress()+"'></progress>";$("#network-indicator").style.color=state.network?"#65e3a0":"#ef7070"}
 
 const apps=[["archives","folder","archives"],["notes","notes","notes"],["usb","usb","usbName"],["browser","browser","browser"],["cloud","cloud","cloud"],["calculator","calculator","calculator"],["trash","trash","trash"],["settings","settings","settings"]];
@@ -62,33 +62,55 @@ function openMatrixAccess(){const w=createWindow({id:"matrix-access",title:"DOSS
 function renderQuickPanel(){const p=$("#quick-panel");p.innerHTML="<h3>"+(state.lang==="fr"?"Paramètres rapides":"Quick settings")+"</h3><div class='quick-grid'><button class='wifi "+(state.network?"active":"")+"'>Wi‑Fi<br><small>"+(state.network?NETWORK.ssid:tr("offline"))+"</small></button><button class='airplane "+(state.airplaneClicks%2?"active":"")+"'>✈<br><small>"+(state.lang==="fr"?"Mode avion":"Airplane mode")+"</small></button><button class='brightness'>☀<br><small>75 %</small></button><button class='settings-open'>⚙<br><small>"+tr("settings")+"</small></button></div><div class='wifi-form hidden'><input class='ssid' placeholder='SSID'><input class='server' placeholder='SERVER'><input class='key' placeholder='CONNECTION KEY'><button class='primary connect'>CONNECT</button><p class='wifi-result'></p></div>";$(".wifi",p).onclick=()=>$(".wifi-form",p).classList.toggle("hidden");$(".airplane",p).onclick=()=>{state.airplaneClicks++;save();renderQuickPanel();if(state.airplaneClicks>=11&&!state.mapUnlocked){mark("mapUnlocked");openWorldMap()}};$(".settings-open",p).onclick=openSettings;$(".connect",p).onclick=()=>{if(!state.matrixUnlocked){$(".wifi-result",p).textContent=state.lang==="fr"?"Configuration active introuvable.":"Active configuration unavailable.";return}if($(".ssid",p).value===NETWORK.ssid&&$(".server",p).value===NETWORK.server&&$(".key",p).value===NETWORK.key){mark("network",state.lang==="fr"?"Réseau A-17 restauré":"A-17 network restored");renderQuickPanel()}else $(".wifi-result",p).textContent=state.lang==="fr"?"Configuration refusée.":"Configuration rejected."}}
 function openSettings(){const w=createWindow({id:"settings",title:tr("settings"),symbol:"settings",width:600,height:470,content:"<div class='puzzle-head'><h2>ArchiveOS Settings</h2><p>"+(state.lang==="fr"?"Réseau, affichage, langue et récupération.":"Network, display, language and recovery.")+"</p></div><div class='cloud-grid'><button class='cloud-card quick-open'><h3>Wi‑Fi</h3><p>"+(state.network?NETWORK.ssid:tr("offline"))+"</p></button><button class='cloud-card lang-open'><h3>LANGUAGE</h3><p>"+(state.lang==="fr"?"Français":"English")+"</p></button><button class='cloud-card fullscreen'><h3>DISPLAY</h3><p>FULL SCREEN</p></button></div>"});$(".quick-open",w).onclick=()=>{$("#quick-panel").classList.remove("hidden");renderQuickPanel()};$(".lang-open",w).onclick=()=>$("#language-indicator").click();$(".fullscreen",w).onclick=()=>document.documentElement.requestFullscreen?.()}
 
-function browserPage(url){if(url.includes("cloud.marianne.local"))return"<h1>Nuage Marianne</h1><p>"+(state.lang==="fr"?"Archive reconstituée depuis le serveur A-17.":"Archive reconstructed from the A-17 server.")+"</p><button class='primary open-cloud-page'>OPEN CLOUD</button>";if(url.includes("archives-civiles.local"))return"<h1>Archives civiles A-17</h1><p>"+(state.lang==="fr"?"Index reconstitué — accès extérieur désactivé.":"Reconstructed index — outside access disabled.")+"</p><ul><li>Bulletins municipaux</li><li>Quarantaine sanitaire</li><li>Services de proximité</li></ul>";return"<h1>404</h1><p>INTERNAL PAGE NOT FOUND</p>"}
-function openBrowser(){if(!state.network){createWindow({id:"browser",title:tr("browser")+" — Aster",symbol:"browser",width:830,height:570,content:"<div class='browser-page offline'><div><h1>⌁</h1><h2>"+tr("offline")+"</h2><p>A-17 / ERR_GATEWAY_DOWN</p></div></div>"});return}const w=createWindow({id:"browser",title:tr("browser")+" — Aster",symbol:"browser",width:880,height:600,content:"<div class='browser-shell'><div class='browser-tabs'><button class='browser-tab active'>Archives civiles ×</button><button class='browser-tab new-tab'>＋</button></div><div class='browser-toolbar'><button class='back'>‹</button><button class='forward'>›</button><button class='reload'>↻</button><input class='address' value='https://archives-civiles.local/'><button class='go'>GO</button></div><div class='browser-viewport'></div></div>"});const history=["https://archives-civiles.local/"],view=$(".browser-viewport",w),address=$(".address",w);let at=0;const nav=url=>{if(/orivexapro\.github\.io\/19-42-arg\/?$/i.test(url)){mark("easterEgg");openSecretVideo();return}view.innerHTML=browserPage(url);address.value=url;if(!history[at]||history[at]!==url){history.splice(at+1);history.push(url);at=history.length-1}$(".open-cloud-page",view)?.addEventListener("click",openCloud)};$(".go",w).onclick=()=>nav(address.value);address.onkeydown=e=>{if(e.key==="Enter")nav(address.value)};$(".reload",w).onclick=()=>nav(address.value);$(".back",w).onclick=()=>{if(at>0)nav(history[--at])};$(".forward",w).onclick=()=>{if(at<history.length-1)nav(history[++at])};$(".new-tab",w).onclick=()=>{address.value="https://cloud.marianne.local/";nav(address.value)};nav(history[0])}
-function openSecretVideo(){openScene("secret",state.lang==="fr"?"ARCHIVE NON INDEXÉE":"UNINDEXED ARCHIVE")}
-function openCloud(){if(!state.network){toast(tr("offline"));return openBrowser()}mark("cloud");const w=createWindow({id:"cloud",title:tr("cloud"),symbol:"cloud",width:820,height:570,content:"<div class='puzzle-head'><h2>NUAGE — MARIANNE DUMAS</h2><p>"+(state.lang==="fr"?"Archive personnelle reconstituée. Dernière synchronisation : 18/10/2029.":"Reconstructed personal archive. Last sync: 18 October 2029.")+"</p></div><div class='cloud-grid'><button class='cloud-card' data-doc='diary'><h3>JOURNAL</h3><p>2019–2029</p></button><button class='cloud-card' data-doc='government'><h3>DOCUMENTS RÉCUPÉRÉS</h3><p>ANCC / RESTREINT</p></button><button class='cloud-card magazine-open'><h3>TÉLÉ HEBDOMADAIRE</h3><p>15–21 OCT. 2029</p></button><button class='cloud-card scene' data-scene='kitchen'><h3>CUISINE_CAM02.rec</h3><p>TV / AUDIO FAIBLE</p></button><button class='cloud-card scene' data-scene='technicianCall'><h3>COULOIR_CAM01.rec</h3><p>INTERVENTION FIBRE</p></button><button class='cloud-card scene' data-scene='technicianDrop'><h3>ENTRÉE_CAM03.rec</h3><p>IMAGE SOMBRE</p></button><button class='cloud-card cctv-open'><h3>VIDÉOSURVEILLANCE</h3><p>RUE DES SAULES</p></button></div>"});$$('[data-doc]',w).forEach(b=>b.onclick=()=>openDocument(b.dataset.doc));$(".magazine-open",w).onclick=openMagazine;$$('.scene',w).forEach(b=>b.onclick=()=>openScene(b.dataset.scene));$(".cctv-open",w).onclick=openCctv}
-
-function openMagazine(){
-  if(!state.network){toast(tr("offline"));return}
-  let page=0,zoom=1,spread=true;
-  const w=createWindow({id:"magazine",title:tr("magazine"),symbol:"magazine",width:1160,height:780,content:"<div class='mag-reader'><div class='mag-scroll'><div class='mag-spread'></div></div><div class='mag-controls'><button class='secondary prev' aria-label='Previous page'>◀</button><span class='page-count' aria-live='polite'></span><button class='secondary next' aria-label='Next page'>▶</button><button class='secondary spread-toggle'></button><label>ZOOM <input class='mag-zoom' type='range' min='.8' max='1.8' step='.1' value='1'></label></div></div>"});
-  const board=$(".mag-spread",w),scroller=$(".mag-scroll",w);
-  const draw=()=>{
-    const indices=spread?(page===0||page===17?[page]:[page,page+1]):[page];
-    board.className="mag-spread "+(indices.length===2?"double":"single");
-    board.style.setProperty("--mag-zoom",zoom);
-    board.innerHTML=indices.map(i=>renderMagazinePage(magazinePages[i],i,state.lang)).join("");
-    $(".page-count",w).textContent=indices.map(i=>i+1).join("–")+" / "+magazinePages.length;
-    $(".spread-toggle",w).textContent=spread?(state.lang==="fr"?"Page simple":"Single page"):(state.lang==="fr"?"Double page":"Facing pages");
-    $(".prev",w).disabled=page===0;
-    $(".next",w).disabled=page===17;
-    if(indices.includes(17))mark("magazine");
-  };
-  $(".prev",w).onclick=()=>{page=spread?(page===17?15:Math.max(0,page-2)):Math.max(0,page-1);draw();scroller.scrollTop=0};
-  $(".next",w).onclick=()=>{page=spread?(page===0?1:Math.min(17,page+2)):Math.min(17,page+1);draw();scroller.scrollTop=0};
-  $(".spread-toggle",w).onclick=()=>{spread=!spread;if(spread&&page>0&&page<17&&page%2===0)page--;draw()};
-  $(".mag-zoom",w).oninput=e=>{zoom=Number(e.target.value);draw()};
-  draw();
+function browserPage(url){
+ if(isTvUrl(url))return state.network?renderTvSite(url,state.lang):"<div class='browser-page offline'><h2>"+tr("offline")+"</h2></div>";
+ if(url.includes("cloud.marianne.local"))return"<h1>Nuage Marianne</h1><p>"+(state.lang==="fr"?"Archive reconstituée depuis le serveur A-17.":"Archive reconstructed from the A-17 server.")+"</p><button class='primary open-cloud-page'>OPEN CLOUD</button>";
+ if(url.includes("archives-civiles.local"))return"<h1>Archives civiles A-17</h1><p>"+(state.lang==="fr"?"Index reconstitué — accès extérieur désactivé.":"Reconstructed index — outside access disabled.")+"</p><ul><li>Bulletins municipaux</li><li>Quarantaine sanitaire</li><li>Services de proximité</li></ul>";
+ return"<h1>404</h1><p>INTERNAL PAGE NOT FOUND</p>";
 }
+function openBrowser(initialUrl=null){
+ const old=document.getElementById("win-browser");
+ if(!state.network){
+  if(old?._asterNavigate){old._asterNavigate(initialUrl||"https://archives-civiles.local/");focusWindow(old);return}
+  createWindow({id:"browser",title:tr("browser")+" — Aster",symbol:"browser",width:830,height:570,content:"<div class='browser-page offline'><div><h1>⌁</h1><h2>"+tr("offline")+"</h2><p>A-17 / ERR_GATEWAY_DOWN</p></div></div>"});
+  return;
+ }
+ if(old&&!$(".browser-shell",old)){old.remove();syncTaskbar()}
+ else if(old?._asterNavigate){focusWindow(old);if(initialUrl)old._asterNavigate(initialUrl);return}
+ const w=createWindow({id:"browser",title:tr("browser")+" — Aster",symbol:"browser",width:960,height:680,content:"<div class='browser-shell'><div class='browser-tabs'><button class='browser-tab active'>Archives civiles ×</button><button class='browser-tab new-tab'>＋</button></div><div class='browser-toolbar'><button class='back'>‹</button><button class='forward'>›</button><button class='reload'>↻</button><input class='address' value='https://archives-civiles.local/'><button class='go'>GO</button></div><div class='browser-viewport'></div></div>"});
+ const history=[],view=$(".browser-viewport",w),address=$(".address",w);let at=-1;
+ const nav=(url,record=true)=>{
+  const target=String(url||"").trim();
+  if(/orivexapro\.github\.io\/19-42-arg\/?$/i.test(target)){mark("easterEgg");openSecretVideo();return}
+  if(!state.network){view.innerHTML="<div class='browser-page offline'><h2>"+tr("offline")+"</h2><p>A-17 / ERR_GATEWAY_DOWN</p></div>";address.value=target;return}
+  view.innerHTML=browserPage(target);address.value=target;
+  $(".browser-tab.active",w).textContent=isTvUrl(target)?"Télé Hebdomadaire ×":"Archives civiles ×";
+  if(record&&history[at]!==target){history.splice(at+1);history.push(target);at=history.length-1}
+  if(isTvUrl(target))mark("magazine");
+  view.scrollTop=0;
+ };
+ w._asterNavigate=nav;
+ view.addEventListener("click",event=>{
+  const link=event.target.closest("[data-tv-url]");
+  if(link&&view.contains(link)){event.preventDefault();nav(link.dataset.tvUrl);return}
+  if(event.target.closest(".open-cloud-page"))openCloud();
+ });
+ view.addEventListener("submit",event=>{
+  if(!event.target.matches(".tv-search"))return;
+  event.preventDefault();
+  const q=event.target.querySelector('input[name="q"]')?.value?.trim()||"";
+  nav(TV_SITE_URL+"recherche?q="+encodeURIComponent(q));
+ });
+ $(".go",w).onclick=()=>nav(address.value);
+ address.onkeydown=e=>{if(e.key==="Enter")nav(address.value)};
+ $(".reload",w).onclick=()=>nav(address.value,false);
+ $(".back",w).onclick=()=>{if(at>0)nav(history[--at],false)};
+ $(".forward",w).onclick=()=>{if(at<history.length-1)nav(history[++at],false)};
+ $(".new-tab",w).onclick=()=>nav("https://cloud.marianne.local/");
+ nav(initialUrl||"https://archives-civiles.local/");
+}
+function openSecretVideo(){openScene("secret",state.lang==="fr"?"ARCHIVE NON INDEXÉE":"UNINDEXED ARCHIVE")}
+function openCloud(){if(!state.network){toast(tr("offline"));return openBrowser()}mark("cloud");const w=createWindow({id:"cloud",title:tr("cloud"),symbol:"cloud",width:820,height:570,content:"<div class='puzzle-head'><h2>NUAGE — MARIANNE DUMAS</h2><p>"+(state.lang==="fr"?"Archive personnelle reconstituée. Dernière synchronisation : 18/10/2029.":"Reconstructed personal archive. Last sync: 18 October 2029.")+"</p></div><div class='cloud-grid'><button class='cloud-card' data-doc='diary'><h3>JOURNAL</h3><p>2019–2029</p></button><button class='cloud-card' data-doc='government'><h3>DOCUMENTS RÉCUPÉRÉS</h3><p>ANCC / RESTREINT</p></button><button class='cloud-card magazine-open'><h3>TÉLÉ HEBDOMADAIRE</h3><p>"+(state.lang==="fr"?"Copie conservée par Marianne pour André · 15–21 OCT. 2029":"Copy kept by Marianne for André · 15–21 OCT. 2029")+"</p></button><button class='cloud-card scene' data-scene='kitchen'><h3>CUISINE_CAM02.rec</h3><p>TV / AUDIO FAIBLE</p></button><button class='cloud-card scene' data-scene='technicianCall'><h3>COULOIR_CAM01.rec</h3><p>INTERVENTION FIBRE</p></button><button class='cloud-card scene' data-scene='technicianDrop'><h3>ENTRÉE_CAM03.rec</h3><p>IMAGE SOMBRE</p></button><button class='cloud-card cctv-open'><h3>VIDÉOSURVEILLANCE</h3><p>RUE DES SAULES</p></button></div>"});$$('[data-doc]',w).forEach(b=>b.onclick=()=>openDocument(b.dataset.doc));$(".magazine-open",w).onclick=()=>openBrowser(TV_SITE_URL);$$('.scene',w).forEach(b=>b.onclick=()=>openScene(b.dataset.scene));$(".cctv-open",w).onclick=openCctv}
 
 const sceneInfo={cctv:{title:"CAM-EXT-04 · 18/10/2029 19:12",duration:240},kitchen:{title:"CUISINE_CAM02 · 12/10/2029",duration:210},technicianCall:{title:"COULOIR_CAM01 · 02/10/2029",duration:230},technicianDrop:{title:"ENTRÉE_CAM03 · 02/10/2029",duration:210},reconstruction:{title:"RECONSTITUTION PSX · 18/10/2029",duration:240},secret:{title:"ARCHIVE NON INDEXÉE · 19:42",duration:180}};
 function drawScene(id,x,f){const w=x.canvas.width,h=x.canvas.height;x.fillStyle=id==="kitchen"?"#2b241d":id==="technicianCall"||id==="technicianDrop"?"#171b20":"#0b1518";x.fillRect(0,0,w,h);if(id==="cctv"){x.fillStyle="#3c463f";x.fillRect(0,h*.7,w,h*.3);x.fillStyle="#25332d";x.fillRect(w*.68,h*.18,w*.2,h*.52);const px=40+Math.min(f,75)*5;x.fillStyle="#9d7d65";x.beginPath();x.moveTo(px,h*.68);x.lineTo(px+22,h*.35);x.lineTo(px+48,h*.68);x.fill();if(f>92&&f<150){x.fillStyle="#ddd";x.fillRect(0,0,w,h);x.fillStyle="#111";for(let i=0;i<80;i++)x.fillRect(Math.random()*w,Math.random()*h,Math.random()*50,2);if(f>=108&&f<=114){x.fillStyle="#b9a44a";x.font="bold 56px serif";x.fillText("ANCC",w*.42,h*.52)}}}else if(id==="kitchen"){x.fillStyle="#635443";x.fillRect(0,h*.62,w,h*.38);x.fillStyle="#704d35";x.fillRect(60,70,190,125);x.fillStyle="#9ad0d7";x.fillRect(78,88,155,90);const px=390+Math.sin(f/12)*15;x.fillStyle="#bd8062";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+26,h*.32);x.lineTo(px+60,h*.7);x.fill();x.fillStyle="#e37c31";x.fillRect(px+40,h*.62,70,10)}else if(id==="technicianCall"){x.fillStyle="#36434c";x.fillRect(90,40,210,300);x.fillStyle="#79838c";x.fillRect(370,55,145,290);const px=250+Math.sin(f/18)*10;x.fillStyle="#3c4c58";x.beginPath();x.moveTo(px,h*.72);x.lineTo(px+30,h*.27);x.lineTo(px+75,h*.72);x.fill();x.fillStyle="#111";x.fillRect(px+53,h*.31,12,32)}else if(id==="technicianDrop"){x.fillStyle="#202a31";x.fillRect(0,h*.68,w,h*.32);x.fillStyle="#465057";x.fillRect(100,45,180,290);const px=210+Math.min(f,120)*2.5;x.fillStyle="#35434c";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+25,h*.3);x.lineTo(px+65,h*.7);x.fill();if(f>90){x.fillStyle="#171b1d";x.fillRect(430,h*.77,25,15);x.strokeStyle="#7d7139";x.strokeRect(430,h*.77,25,15)}}else{x.fillStyle="#182b4a";x.beginPath();x.moveTo(0,h*.75);x.lineTo(w*.3,h*.2);x.lineTo(w*.5,h*.75);x.fill();x.fillStyle="#74394c";x.fillRect(w*.66,h*.45,110,70);const px=w*.28+Math.sin(f/16)*25;x.fillStyle="#c59a72";x.beginPath();x.moveTo(px,h*.7);x.lineTo(px+25,h*.32);x.lineTo(px+65,h*.7);x.fill()}x.fillStyle="#e8eeee";x.font="15px monospace";x.fillText(sceneInfo[id].title,14,24)}

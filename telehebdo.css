@@ -1,0 +1,54 @@
+/* Télé Hebdomadaire: simulated local website inside Aster */
+#win-browser .window-content{padding:0;overflow:hidden}
+#win-browser .browser-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+#win-browser .browser-viewport{flex:1;min-height:0;overflow:auto;background:#f2f4f8;color:#1b3050}
+.tv-web{--r:#c92e37;--b:#1e4e89;--y:#ffd53f;font:14px/1.5 system-ui,Segoe UI,sans-serif;background:#f3f5fa;color:#1b3050;min-height:100%}
+.tv-web *{box-sizing:border-box}.tv-web button{cursor:pointer;font:inherit}.tv-web h1,.tv-web h2,.tv-web h3{line-height:1.16;margin:0}.tv-web h1{font-size:clamp(24px,3vw,36px)}.tv-web h2{font-size:21px}
+.tv-head{background:#fff;box-shadow:0 3px 16px #2745651b}.tv-top{background:#173f70;color:#deedff;display:flex;justify-content:space-between;font-size:10px;font-weight:800;letter-spacing:.07em;padding:4px 20px}
+.tv-brandline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}
+.tv-brand{display:flex;align-items:center;gap:10px;min-width:0}.tv-brand strong{display:block;color:var(--r);font-size:clamp(19px,2.7vw,32px);font-weight:1000;letter-spacing:-.05em;line-height:1}.tv-brand strong i{color:var(--b);font-style:normal}.tv-brand small{color:#697e91;font-weight:700}
+.tv-mascot{flex:none;width:95px;height:53px;border-radius:8px;overflow:hidden;background:var(--y)}
+.tv-web svg{display:block;width:100%;height:100%;object-fit:cover}
+.tv-search{display:flex;width:min(330px,41%);border:2px solid #dfe7ef;border-radius:6px;overflow:hidden}
+.tv-search input{flex:1;min-width:0;border:0;background:#fff;color:#203b58;padding:9px}
+.tv-search button{border:0;background:var(--y);padding:9px 12px;color:#153553;font-weight:900}
+.tv-navbar{display:flex;background:var(--r);color:#fff;padding:0 13px;align-items:center;gap:4px}
+.tv-navbar button{background:transparent;color:#fff;border:0;padding:11px 15px;font-weight:850}
+.tv-navbar button.active,.tv-navbar button:hover{background:#a71c2c}.tv-navbar span{margin-left:auto;font-size:12px}
+.tv-content{padding:18px;max-width:1220px;margin:auto}
+.tv-hero{display:grid;grid-template-columns:1fr .85fr;min-height:210px;border-radius:10px;overflow:hidden;background:linear-gradient(115deg,#183d76,#286ba9);color:#fff}
+.tv-hero>div{padding:24px}.tv-hero p{color:#e4f0ff;line-height:1.6}.tv-hero figure{margin:0;overflow:hidden}.tv-hero figure svg{height:100%}
+.tv-sticker{display:inline-block;background:var(--y);color:#153653;border-radius:3px;padding:5px 10px;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+.tv-primary{display:inline-block;background:var(--y);color:#183750;border:0;border-radius:5px;padding:10px 14px;font-weight:900}
+.tv-columns{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:17px;margin-top:20px}.tv-columns h2{margin-bottom:8px}.tv-columns>div>p{color:#6b7e91}
+.tv-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:9px}
+.tv-daycard{padding:10px;border:1px solid #d9e3ed;border-radius:8px;background:#fff}
+.tv-daycard b{display:block;color:var(--r)}.tv-daycard time{display:block;color:#697a8c;font-size:11px}
+.tv-thumb{height:74px;border-radius:5px;overflow:hidden;margin:9px 0}
+.tv-outline{padding:7px 10px;border:1px solid #98afc7;color:var(--b);background:#fff;border-radius:5px;font-weight:800;font-size:12px}
+.tv-outline:hover{background:#ebf3ff}
+.tv-news{display:grid;grid-template-columns:35% minmax(0,1fr);gap:14px;padding:14px;margin-top:18px;background:#fff;border:1px solid #dae3ed;border-radius:9px}
+.tv-news h3{margin-top:7px;color:var(--r);font-size:15px}.tv-news p{color:#546981}
+.tv-aside{border:1px solid #dae3ed;border-radius:9px;background:#fff;padding:13px}.tv-aside>svg{max-height:120px}.tv-aside h3{border-top:3px solid var(--y);padding-top:12px}.tv-aside p{font-size:12px;color:#61758a}.tv-ad{border-bottom:1px solid #dae3ed;padding-bottom:9px}
+.tv-listing,.tv-results{background:#fff;padding:17px;border-radius:9px}
+.tv-listing>p{color:#617489}.tv-days,.tv-channels{display:flex;gap:7px;overflow:auto;padding:12px 0}
+.tv-day{flex:1 0 106px;border:1px solid #d4dfeb;background:#fff;color:var(--b);border-radius:8px;padding:9px 5px;font-weight:850}
+.tv-day.active{background:var(--r);border-color:var(--r);color:#fff}
+.tv-chip{white-space:nowrap;border:1px solid #ccdaeb;border-radius:22px;padding:8px 13px;color:var(--b);background:#fff;font-weight:800}
+.tv-chip.active{background:var(--b);color:#fff}
+.tv-grids{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:12px}
+.tv-channel{border:1px solid #d7e1eb;border-radius:9px;overflow:hidden}
+.tv-channel header{display:flex;gap:12px;align-items:center;background:var(--b);color:#fff;padding:9px}
+.tv-channel header .tv-thumb{width:90px;height:57px;margin:0;flex-shrink:0}.tv-channel h2{font-size:19px}
+.tv-channel ol{list-style:none;padding:0;margin:0}
+.tv-show{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:10px;border-bottom:1px solid #e8eef4}
+.tv-show:nth-child(even){background:#f8fafd}.tv-show:last-child{border-bottom:0}
+.tv-show time{color:var(--b);font-weight:900;font-variant-numeric:tabular-nums}
+.tv-show strong{font-size:13px;display:block}.tv-show p{margin:3px 0 0;font-size:11px;line-height:1.4;color:#6b7e90}
+.tv-disclaimer{text-align:center;font-size:11px}
+.tv-result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.tv-result{padding:12px;border:1px solid #d9e4ed;border-radius:8px}.tv-result small{color:#718096}
+.tv-result time{color:var(--r);font-weight:900}.tv-result>p{color:#60758a;font-size:12px}.tv-noresults{padding:20px;background:#f4f7fa}
+.tv-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;background:#173f70;color:#e3efff;padding:17px;font-size:11px}
+@media(max-width:850px){.tv-columns{grid-template-columns:1fr}.tv-aside{display:none}.tv-navbar span{display:none}}
+@media(max-width:580px){.tv-brandline{display:block}.tv-search{width:100%;margin-top:12px}.tv-hero{grid-template-columns:1fr}.tv-hero figure{max-height:160px}.tv-news{grid-template-columns:1fr}.tv-grids{grid-template-columns:1fr}.tv-content{padding:10px}}

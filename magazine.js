@@ -1,7 +1,7 @@
 
 const esc=value=>String(value??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const local=(value,lang)=>typeof value==="string"?value:(value?.[lang]??value?.fr??"");
-function art(kind){
+export function art(kind){
  const start='<svg class="mag-art" viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">';
  const sky='<rect width="640" height="350" fill="#f3d9b8"/><circle cx="520" cy="85" r="52" fill="#f5a85a"/>';
  const tv='<g transform="translate(245 74)"><rect x="0" y="0" width="270" height="200" rx="26" fill="#273c53" stroke="#14273b" stroke-width="8"/><rect x="24" y="26" width="179" height="143" rx="20" fill="#76bfbc"/><path d="M37 134Q115 40 192 137" stroke="#c9f3d2" fill="none" stroke-width="14"/><circle cx="229" cy="74" r="13" fill="#f7c95b"/><circle cx="229" cy="116" r="9" fill="#eaa16b"/><path d="M68 204h130" stroke="#18283b" stroke-width="12"/><path d="M88 -24l46 24 54 -38" stroke="#273c53" stroke-width="9" fill="none"/></g>';
