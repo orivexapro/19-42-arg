@@ -6,8 +6,13 @@ import { archiveFiles, magazinePages, emblemTarget, USB_CODE, MATRIX_CODE, MAINT
 const read=(name)=>readFileSync(new URL("../"+name,import.meta.url),"utf8");
 const app=read("app.js"),html=read("index.html"),css=read("game.css")+read("shell.css"),icons=read("icons.js"),cinematics=read("cinematics.js");
 
-test("le jeu démarre par une véritable introduction Three.js",()=>{assert.match(html,/intro-canvas/);assert.match(app,/function runIntro/);assert.match(cinematics,/THREE\.WebGLRenderer/);assert.match(cinematics,/requestAnimationFrame\(render\)/)});
-test("la cinématique propose plein écran et passage",()=>{assert.match(html,/fullscreen-intro/);assert.match(html,/skip-intro/);assert.match(app,/requestFullscreen/)});
+test("le jeu charge le film local après une action du joueur",()=>{
+  assert.match(html,/<video id="intro-film" preload="auto" playsinline/);
+  assert.ok(html.includes('data-src="assets/intro/paris-braise-final-r01.mp4"'));
+  assert.ok(read("intro-player.js").includes('listen(start, "click", play)'));
+  assert.doesNotMatch(html,/<video[^>]+autoplay/);
+});
+test("la cinématique propose plein écran et passage",()=>{assert.match(html,/fullscreen-intro/);assert.match(html,/skip-intro/);assert.match(read("intro-player.js"),/requestFullscreen/)});
 test("le code USB officiel est 2311 et 1141 a disparu",()=>{assert.equal(USB_CODE,"2311");assert.doesNotMatch(app+read("puzzles.js"),/1141/)});
 test("l’indice USB est le récit naturel du chat au 23 novembre 2024",()=>{assert.match(archiveFiles.catJournal.body.fr,/Le 23 novembre 2024.*petit chat abandonné/s);assert.doesNotMatch(archiveFiles.catJournal.body.fr,/mot de passe|code/i)});
 test("le pavé fonctionne au clavier physique",()=>{assert.match(app,/w\.onkeydown/);assert.match(app,/event\.key|e\.key/);assert.match(app,/USB_CODE/)});
@@ -41,7 +46,12 @@ test("le bureau respecte sélection, double clic, Entrée et menu contextuel",()
 test("l’explorateur possède historique, recherche, barre d’adresse et vues",()=>{for(const token of ["explorer-toolbar","address-bar","explorer-search","ex-back","ex-forward","view-toggle"])assert.match(app,new RegExp(token))});
 test("la barre des tâches distingue actif et réduit avec aperçu",()=>{assert.match(app,/minimized-task/);assert.match(app,/task-preview/);assert.match(css,/task-app\.active/);assert.match(css,/task-app:hover \.task-preview/)});
 test("la reprise ne force pas la cinématique et permet de la revoir",()=>{assert.match(app,/state\.introSeen&&!force/);assert.match(html,/replay-intro/);assert.match(app,/runIntro\(true\)/)});
-test("l’introduction est strictement subjective avec main articulée et transition écran",()=>{for(const token of ["doorPivot.rotation","makeHand","CapsuleGeometry","fingers","handlePivot","desktopTex","camera.position","lastStep"])assert.match(cinematics,new RegExp(token.replace(".","\\.")));assert.doesNotMatch(cinematics,/makeCharacter|room\.character/)});
+test("la fin du film libère le bureau et la lecture peut être passée",()=>{
+  const player=read("intro-player.js");
+  assert.ok(player.includes('listen(video, "ended", () => finish(true))'));
+  assert.ok(player.includes("desktop.inert = false"));
+  assert.ok(player.includes('listen(skip, "click", () => finish(false))'));
+});
 test("le calque de fenêtres ne bloque plus les vrais clics du bureau",()=>{assert.match(css,/\.window-layer\{pointer-events:none\}/);assert.match(css,/\.window-layer>\.window\{pointer-events:auto\}/)});
 test("les vidéos d’archives utilisent aussi des scènes Three.js",()=>{assert.match(app,/createArchiveScene\(canvas,id\)/);assert.match(cinematics,/export function createArchiveScene/);assert.match(cinematics,/lowPolyPerson/);assert.match(cinematics,/logo\.material\.opacity/)});
 test("aucune API payante ou dépendance distante n’est requise",()=>{assert.doesNotMatch(app+html,/openai|stripe|supabase|https:\/\/cdn|apiKey/i)});

@@ -9,12 +9,14 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="game.css?v=3.0.0">
-  <link rel="stylesheet" href="shell.css?v=3.0.0">
+  <link rel="stylesheet" href="shell.css?v=final-r01">
 </head>
 <body>
   <section id="intro" class="intro" aria-label="Introduction">
-    <canvas id="intro-canvas" width="1280" height="720"></canvas>
-    <div class="intro-copy"><p>PARIS · 2129</p><h1>19:41</h1><small id="intro-caption">Une archive attend depuis cent ans.</small></div>
+    <video id="intro-film" preload="auto" playsinline disablepictureinpicture
+      poster="assets/intro/paris-braise-final-r01.jpg" data-src="assets/intro/paris-braise-final-r01.mp4"></video>
+    <div class="intro-copy"><p>PARIS · 2129</p><h1>19:41</h1><button id="start-intro">Commencer</button></div>
+    <small id="intro-status" role="status"></small>
     <div class="intro-actions"><button id="skip-intro">Passer</button><button id="fullscreen-intro">Plein écran</button></div>
   </section>
   <div id="boot" class="boot hidden"><div class="boot-logo"><i></i><i></i><i></i><i></i></div><p>ARCHIVE OS · RECOVERY NODE</p><span></span></div>
@@ -41,6 +43,6 @@
   </main>
   <div id="modal-root"></div>
   <div id="toast" class="toast" aria-live="polite"></div>
-  <script type="module" src="app.js?v=3.0.0"></script>
+  <script type="module" src="app.js?v=final-r01"></script>
 </body>
 </html>

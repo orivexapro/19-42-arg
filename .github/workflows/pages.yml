@@ -25,9 +25,14 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Assemble the playable site
+        run: |
+          mkdir -p _site/assets
+          cp index.html app.js intro-player.js cinematics.js evaluator.js icons.js puzzles.js *.css _site/
+          cp -r assets/intro assets/models assets/utils assets/vendor assets/archiveos-wallpaper.png _site/assets/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

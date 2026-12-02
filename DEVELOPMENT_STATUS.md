@@ -4,6 +4,8 @@
 
 Validation graphique reçue pour R06 (« R062 » dans le message). L’archive R06 de référence a été vérifiée avant production. Les cinq pistes séparées, le mix stéréo, la capture native du bureau et la scène sœur Full HD sont enregistrés. Les contrôles de pose sur 480 images retrouvent la même empreinte pour les trajectoires. Le mix mesure −33,8 LUFS / −16,2 dBTP.
 
+**Contrôle du lecteur avant encodage.** Chrome a lu la copie de revue sur le nouveau lecteur pendant le rendu du master. L’essai réel en plein écran à 800 × 600 a révélé un bouton de fermeture hors champ et la Corbeille sous la barre des tâches. Le placement corrigé permet de sélectionner, ouvrir et fermer les six icônes, de restaurer les Archives et d’ouvrir un document. Le parcours de revue a ensuite réussi, y compris reprise de sauvegarde et accès au bureau après une erreur vidéo simulée. La suite Node compte 45 tests réussis.
+
 **En cours.** Rendu natif des 480 PNG 1920 × 1080 à 30 i/s dans `assets/cinematic/braise-final-r01/`. Après interruption, ouvrir la scène FINAL R01 et reprendre au premier PNG manquant. Après la dernière image, exécuter `scripts/encode_final_r01.py` avec le chemin du master, vérifier les deux films, puis tester le lecteur local et publié avec `scripts/check_intro_flow.mjs`. La branche de production reste au jeu précédent jusqu’à vérification locale.
 
 ## Paris-Braise R06 · production du 30 novembre
