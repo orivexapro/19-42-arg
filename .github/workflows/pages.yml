@@ -34,7 +34,7 @@ jobs:
         run: |
           npm test
           test -f _site/telehebdo.js
-          node --experimental-default-type=module --input-type=module -e "await import('./_site/telehebdo.js')"
+          node --input-type=module -e "await import('./_site/telehebdo.js')"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
