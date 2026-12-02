@@ -13,6 +13,32 @@
 .document{background-color:#eee8d8;background-image:linear-gradient(90deg,rgba(83,59,34,.04) 1px,transparent 1px),linear-gradient(rgba(83,59,34,.03) 1px,transparent 1px);background-size:22px 22px;box-shadow:0 12px 28px rgba(0,0,0,.25);border:1px solid #c6bca4}.government-brand{border-bottom:3px double #293c4b;padding-bottom:12px}.government-logo{box-shadow:inset 0 0 0 2px #263e4d,0 0 0 1px #263e4d}
 @media(max-width:760px){.start-apps{grid-template-columns:repeat(4,1fr)}.explorer-body{grid-template-columns:64px 1fr}.explorer-sidebar span,.explorer-sidebar>small{display:none}.explorer-sidebar button{justify-content:center}.explorer-search{width:130px}.window{min-width:300px}.desktop-icons{grid-template-columns:repeat(2,90px);width:190px}.app-icon{width:86px}.language-panel{width:calc(100vw - 18px)}}
 
+/* Simple Start logo and centered menu. */
+.start-button{display:grid;place-items:center;cursor:pointer}
+.start-button .start-logo{display:block;width:36px;height:36px;flex:none}
+.start-button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.start-menu{left:50%;right:auto;transform:translateX(-50%);bottom:calc(var(--taskbar-h) + 13px);max-width:calc(100vw - 18px)}
+
+#win-notes .window-content{overflow:auto}#win-notes textarea.notes{height:180px;min-height:120px}#win-notes .report-draft{min-height:150px}
+
+/* Start menu footer / power-off. Does not affect the intro, videos or player. */
+.start-footer-controls{display:flex;align-items:center;gap:7px;position:relative}
+.reset-icon{font-size:19px;min-width:31px;height:30px;opacity:.67;padding:0;line-height:1}
+.reset-icon:hover,.reset-icon:focus-visible{opacity:1}
+.power-button{font-size:20px;min-width:34px;height:32px;padding:0;line-height:1}
+.power-menu{position:absolute;bottom:40px;right:0;width:230px;padding:7px;background:#10252d;border:1px solid #67808a;border-radius:9px;box-shadow:0 12px 36px #000b;z-index:850}
+.power-menu button{display:block;width:100%;padding:11px 9px;background:transparent;color:#e9f4f4;border:0;text-align:left;border-radius:5px}
+.power-menu button:hover,.power-menu button:focus-visible{background:#254451}
+.save-resume-screen{position:fixed;inset:0;z-index:6000;background:#01060a;display:grid;place-items:center;color:#e5f0f3;text-align:center;padding:22px}
+.save-resume-card{width:min(420px,95vw);padding:44px 24px;border:1px solid #345365;border-radius:12px;background:radial-gradient(circle at top,#16323e,#050e14 70%)}
+.save-resume-card .power-symbol{font-size:46px;color:#7ac8e2;margin-bottom:12px}
+.save-resume-card h2{font-size:24px;margin:17px 0 6px}
+.save-resume-card p{color:#bbd1da;line-height:1.55}
+.save-resume-card button{margin-top:20px;padding:12px 22px}
+
+/* A dismissed power overlay must never participate in hit testing. */
+#save-resume-screen[hidden],#save-resume-screen.hidden{display:none!important;pointer-events:none!important}
+
 #intro video { display:block; width:100%; height:100%; object-fit:contain; background:#000; }
 #intro { transition:opacity .24s ease; }
 #intro .intro-copy { bottom:16%; pointer-events:auto; }

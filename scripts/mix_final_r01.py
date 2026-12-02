@@ -34,6 +34,8 @@ record('exterior','exterior-embers',4,16,0,-43,-.33,(120,640),.6,.6)
 # Low-level handle, release, seal of the door closing off camera once the gaze turns to Paris.
 record('door','door-handle-open',.16,.41,1.00,-27.5,-.06,(145,3300),.032,.065)
 record('door','door-handle-open',.58,.42,1.61,-33,-.19,(125,2100),.06,.10)
+# Short wooden hinge under the first swing of the door.
+record('door','wooden-hinge',.16,.65,1.81,-39,-.18,(320,2250),.09,.18)
 record('door','door-handle-open',.99,.18,2.29,-34,-.25,(165,2300),.02,.04)
 record('door','door-handle-open',1.17,.48,5.02,-34,.28,(145,1250),.075,.18)
 # Distinct, softer shoe contacts. The recorded envelope crests at each animated footfall.

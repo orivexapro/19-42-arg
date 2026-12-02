@@ -1,0 +1,55 @@
+
+/* Télé Hebdomadaire — original, entirely local print design. */
+#win-magazine .window-content{padding:10px;overflow:hidden}
+.mag-reader{height:100%;display:flex;flex-direction:column;gap:8px;min-height:0}
+.mag-scroll{flex:1;min-height:0;overflow:auto;background:#20212a;padding:20px 10px 24px;border-radius:6px;scrollbar-color:#bca07a #29303a}
+.mag-spread{--mag-zoom:1;display:flex;justify-content:center;align-items:stretch;width:max-content;max-width:none;min-width:100%;gap:3px;filter:drop-shadow(0 13px 15px #0009)}
+.mag-sheet{font-size:calc(10px * var(--mag-zoom));position:relative;flex:0 0 calc(440px * var(--mag-zoom));width:calc(440px * var(--mag-zoom));min-height:calc(675px * var(--mag-zoom));padding:calc(20px * var(--mag-zoom));display:flex;flex-direction:column;background:#f8f2df;color:#2d2e35;border:1px solid #d5c6ab;box-shadow:inset 4px 0 12px #9d836329;line-height:1.27}
+.mag-sheet:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background:repeating-linear-gradient(0deg,#a9946a 0 1px,transparent 1px 5px)}
+.mag-page-inner{flex:1;position:relative}
+.mag-sheet footer{display:flex;justify-content:space-between;border-top:1px solid #a68e80;padding-top:.7em;margin-top:1.2em;font:600 .85em Arial,sans-serif;letter-spacing:.03em}
+.mag-mast{display:flex;align-items:end;justify-content:space-between;border-bottom:3px double #263b51;padding-bottom:.5em;gap:1em}
+.mag-mast b{font:bold 2em Georgia,serif;color:#b24735}.mag-mast i{font-style:normal;color:#263b51}
+.mag-mast small{font-size:1em;font-weight:700;white-space:nowrap}
+.mag-cover{background:#ffdfb9;border:8px solid #f5e6ca}
+.mag-cover-ribbon{background:#b84336;color:#fff;text-align:center;padding:.5em;letter-spacing:.1em;font-size:1.1em;font-weight:bold}
+.mag-cover h1{font:bold 6em/.82 Georgia,serif;letter-spacing:-.05em;color:#a93e37;margin:.22em 0;transform:rotate(-2deg)}
+.mag-cover h1 em{font-size:.77em;font-style:normal;color:#223a53}
+.mag-cover .mag-kicker{background:#263b51;color:white;padding:.8em;margin:1.4em 0 .4em;text-transform:uppercase;letter-spacing:.09em;font-size:1.4em;font-weight:800}
+.mag-cover .mag-hero{margin:.5em -1em 1em;box-shadow:0 6px 12px #9c684555}
+.mag-art{width:100%;height:auto;display:block}
+.mag-cover h2{font:bold 2.5em Georgia,serif;color:#a63d30;margin:.15em 0}.mag-cover p{font-size:1.3em}
+.mag-teasers{display:flex;justify-content:space-between;gap:.8em;margin-top:1em}
+.mag-teasers span{background:#f9f2d8;border:2px solid #ad5346;padding:.6em;font-weight:bold}
+.mag-day{display:flex;justify-content:space-between;align-items:center;background:#bd4939;color:#fff;padding:.6em .8em;margin:.8em 0}
+.mag-day strong{font:bold 3.2em Georgia,serif;text-transform:uppercase}.mag-day span{font-size:1.2em;font-weight:700}
+.mag-strap{margin:.4em 0 1em;font-style:italic;color:#674d40;font-size:1.25em}
+.mag-schedule-art{height:calc(87px * var(--mag-zoom));overflow:hidden;border:2px solid #d3b88a;margin-bottom:1em}
+.mag-schedule-art svg{height:100%;object-fit:cover}
+.mag-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}
+.mag-channel{min-width:0;background:#fff9eb;border:1px solid #cfbda5}
+.mag-channel header{display:flex;align-items:center;justify-content:space-between;background:#283b52;color:white;padding:.5em .7em;font-size:1.18em;letter-spacing:.08em}
+.mag-program{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:.5em;padding:.35em .4em;border-bottom:1px dotted #b9ac9d}
+.mag-program:last-child{border-bottom:0}
+.mag-program time{color:#aa3e36;font-weight:800;font-size:1.05em}
+.mag-program strong{display:block;font-weight:750;font-size:.97em;overflow-wrap:break-word}
+.mag-program p{font-size:.84em;color:#575c62;margin:.12em 0 0;line-height:1.13}
+.mag-endnote{font-size:.85em;color:#756b5a;margin:1em 0 0}
+.mag-editor-head{border-bottom:4px solid #ba4939;padding-bottom:1.5em}
+.mag-editor-head span{font-weight:bold;letter-spacing:.2em;color:#a94534}
+.mag-editor-head h1,.mag-back h1{font:4.3em/1.04 Georgia,serif;color:#273d50;margin:.35em 0}
+.mag-editor-head h2{font:2.2em Georgia,serif;color:#b44535;margin:.3em 0}
+.mag-feature-art{border:6px solid #fff;box-shadow:0 5px 16px #5554;margin:1.5em 0}
+.mag-intro-copy,.mag-back-copy{font:1.65em/1.5 Georgia,serif;white-space:pre-line}
+.mag-mini-panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;border-top:3px solid #b84d3e;padding-top:1em}
+.mag-mini-panels div{min-width:0;background:#fff9e9;padding:.6em;border:1px solid #ded0b3}
+.mag-mini-panels strong{display:block;font-size:1em;margin:.4em 0;color:#a33e34}
+.mag-mini-panels p{font-size:.9em;margin:0}
+.mag-back-copy{background:#fffaf0;border-left:5px solid #ad4838;padding:1em}
+.mag-barcode{text-align:right;font-size:2em;margin-top:1.2em}.mag-barcode small{display:block;font:10px Arial}
+.mag-controls{margin:0;max-width:none;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;background:#11252f;padding:9px;color:white;border:1px solid #34515b;border-radius:5px}
+.mag-controls button{min-width:38px;padding:7px 10px;color:#e6f3f5;background:#243c48;border:1px solid #53707b;border-radius:4px}
+.mag-controls button:disabled{opacity:.35}
+.mag-controls .page-count{min-width:75px;text-align:center;font-weight:bold}
+.mag-controls label{display:flex;align-items:center;gap:8px;font-size:12px}.mag-controls input{width:110px}
+@media(max-width:750px){.mag-scroll{padding:8px}.mag-sheet{flex-basis:calc(340px * var(--mag-zoom));width:calc(340px * var(--mag-zoom))}.mag-controls{gap:4px}.mag-day strong{font-size:2.5em}.mag-spread.double{justify-content:flex-start}}

@@ -125,6 +125,8 @@ try {
     await until("performance.getEntriesByType('navigation')[0]?.type==='reload' && document.readyState==='complete'");
     await until("document.querySelector('#desktop') && !document.querySelector('#desktop').classList.contains('hidden') && document.querySelector('#intro').classList.contains('hidden')");
     assert(await evaluate("document.querySelector('#language-indicator').textContent==='ENG' && !document.querySelector('#intro-film').hasAttribute('src')"));
+    await click("#resume-save");
+    assert(await evaluate("!document.querySelector('#desktop').inert"));
     // Simulate an unavailable stream. The player must still allow entry into the game.
     await send("Network.setCacheDisabled",{cacheDisabled:true});
     await send("Network.setBlockedURLs",{urls:["*paris-braise-final-r01.mp4*"]});

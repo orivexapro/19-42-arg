@@ -6,7 +6,10 @@ Validation graphique reçue pour R06 (« R062 » dans le message). L’archive R
 
 **Contrôle du lecteur avant encodage.** Chrome a lu la copie de revue sur le nouveau lecteur pendant le rendu du master. L’essai réel en plein écran à 800 × 600 a révélé un bouton de fermeture hors champ et la Corbeille sous la barre des tâches. Le placement corrigé permet de sélectionner, ouvrir et fermer les six icônes, de restaurer les Archives et d’ouvrir un document. Le parcours de revue a ensuite réussi, y compris reprise de sauvegarde et accès au bureau après une erreur vidéo simulée. La suite Node compte 45 tests réussis.
 
-**En cours.** Rendu natif des 480 PNG 1920 × 1080 à 30 i/s dans `assets/cinematic/braise-final-r01/`. Après interruption, ouvrir la scène FINAL R01 et reprendre au premier PNG manquant. Après la dernière image, exécuter `scripts/encode_final_r01.py` avec le chemin du master, vérifier les deux films, puis tester le lecteur local et publié avec `scripts/check_intro_flow.mjs`. La branche de production reste au jeu précédent jusqu’à vérification locale.
+**2 décembre 2026.** Les 480 PNG natifs sont terminés et ont été récupérés (948 899 346 octets). Ils ont servi à encoder le master de 25 335 466 octets et la copie web de 6 125 429 octets. Un bref grincement enregistré sous CC0 accompagne l’ouverture à 1,81 s. La copie des flux H.264 a préservé les images lors de ce dernier ajustement audio. Mix final −33,7 LUFS, −16,2 dBTP. Les changements de production jusqu’à e1c6de4 (magazine et reprise des sauvegardes) ont été repris lors de l’intégration.
+
+**Livrables.** Master dans `assets/cinematic/masters/`, vidéo du jeu et affiche dans `assets/intro/`, images dans `assets/cinematic/braise-final-r01/`. La scène et les cinq pistes restent modifiables. Utiliser `scripts/archive_final_r01.py` pour réunir les fichiers versionnés et les 480 PNG dans une archive dotée d’un manifeste SHA-256. Prochaine vérification : lecture complète du jeu publié et comparaison du fichier distant avec la vidéo livrée.
+
 
 ## Paris-Braise R06 · production du 30 novembre
 

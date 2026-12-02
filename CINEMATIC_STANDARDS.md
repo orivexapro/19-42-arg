@@ -4,7 +4,7 @@
 
 FINAL R01 utilise les 480 images de la caméra R06, rendues en 1920 × 1080 à 30 i/s avec Eevee et 48 échantillons. Le séquenceur Blender conserve cinq pistes de 16 secondes. Le rendu image emploie la caméra et le compositeur. Après rendu, `scripts/encode_final_r01.py` assemble les PNG et le mix stéréo, termine le raccord vers le véritable bureau et produit deux MP4 H.264 BT.709 avec index en tête. Le master utilise CRF 12 et AAC 256 kbit/s, la copie web CRF 21 et AAC 160 kbit/s.
 
-Le mix PCM mesure −33,8 LUFS intégrés et −16,2 dBTP. Les chaussures suivent les appuis du personnage. Le bruit de fermeture provient du hors-champ, après que le regard a quitté la porte. Vérifier la lisibilité du geste, le premier clic avec le son, le plein écran, la lecture entière et le premier double-clic sur le bureau.
+Le mix PCM final, charnière comprise, mesure −33,7 LUFS intégrés et −16,2 dBTP. Les chaussures suivent les appuis du personnage. Le bruit de fermeture provient du hors-champ, après que le regard a quitté la porte. Vérifier la lisibilité du geste, le premier clic avec le son, le plein écran, la lecture entière et le premier double-clic sur le bureau.
 
 ## Preset 19-41 Cinematic Low Poly
 

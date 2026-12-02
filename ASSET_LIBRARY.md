@@ -4,6 +4,8 @@
 
 La scène `assets/cinematic/blender/19-41_Paris-Braise_FINAL_R01.blend` contient les modèles, matériaux, animations et le compositeur R06. Les cinq pistes stéréo 24 bits à 48 kHz et leur somme sont dans `assets/cinematic/audio/final-r01/`. Garder cette arborescence relative au fichier Blender. Les enregistrements CC0 sont ceux du catalogue ci-dessous. Le choix des extraits et leur placement sont dans `scripts/mix_final_r01.py`. La capture du bureau pour le raccord est `assets/cinematic/source_assets/generated/desktop-final-1080.png`.
 
+La charnière utilise un extrait de 0,65 s de [Wooden Door Squeaking Short 3.aif, RutgerMuller](https://freesound.org/people/RutgerMuller/sounds/104095/), CC0. L’aperçu officiel est conservé dans `audio/source/wooden-hinge.mp3`. Son entrée à 1,81 s accompagne le pivotement de la porte.
+
 ## Variantes de production R06
 
 La scène source R05 et ses cartes restent dans leurs fichiers versionnés. La scène sœur R06 embarque les variantes de table, fauteuil, lampe, porte, quincaillerie, main, manche, ordinateur et architecture. Les licences d’origine des modèles sont listées ci-dessous. Les matériaux R06 sont des créations du projet. Le clavier porte une sérigraphie AZERTY locale. Le panorama original paris-braise-r06.png a été généré pour cette production avec l’outil intégré, sur description textuelle. Les cinq images privées ont servi de références visuelles.
