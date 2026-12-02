@@ -28,10 +28,13 @@ jobs:
       - name: Assemble the playable site
         run: |
           mkdir -p _site/assets
-          cp index.html app.js intro-player.js cinematics.js evaluator.js icons.js puzzles.js magazine.js savegame.js *.css _site/
+          cp index.html app.js intro-player.js cinematics.js evaluator.js icons.js puzzles.js magazine.js telehebdo.js savegame.js *.css _site/
           cp -r assets/intro assets/models assets/utils assets/vendor assets/archiveos-wallpaper.png _site/assets/
       - name: Run game regression tests
-        run: npm test
+        run: |
+          npm test
+          test -f _site/telehebdo.js
+          node --experimental-default-type=module --input-type=module -e "await import('./_site/telehebdo.js')"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
