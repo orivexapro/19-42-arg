@@ -8,7 +8,17 @@ Validation graphique reçue pour R06 (« R062 » dans le message). L’archive R
 
 **2 décembre 2026.** Les 480 PNG natifs sont terminés et ont été récupérés (948 899 346 octets). Ils ont servi à encoder le master de 25 335 466 octets et la copie web de 6 125 429 octets. Un bref grincement enregistré sous CC0 accompagne l’ouverture à 1,81 s. La copie des flux H.264 a préservé les images lors de ce dernier ajustement audio. Mix final −33,7 LUFS, −16,2 dBTP. Les changements de production jusqu’à e1c6de4 (magazine et reprise des sauvegardes) ont été repris lors de l’intégration.
 
-**Livrables.** Master dans `assets/cinematic/masters/`, vidéo du jeu et affiche dans `assets/intro/`, images dans `assets/cinematic/braise-final-r01/`. La scène et les cinq pistes restent modifiables. Utiliser `scripts/archive_final_r01.py` pour réunir les fichiers versionnés et les 480 PNG dans une archive dotée d’un manifeste SHA-256. Prochaine vérification : lecture complète du jeu publié et comparaison du fichier distant avec la vidéo livrée.
+**Livrables.** Master dans `assets/cinematic/masters/`, vidéo du jeu et affiche dans `assets/intro/`, images dans `assets/cinematic/braise-final-r01/`. La scène et les cinq pistes restent modifiables. Utiliser `scripts/archive_final_r01.py` pour réunir les fichiers versionnés et les 480 PNG dans une archive dotée d’un manifeste SHA-256. L’archive complète contient 605 ressources, le manifeste SHA-256 et la révision Git. Contrôle CRC intégral réussi. Les copies du master et du ZIP dans `OneDrive/Documents/19-41-production` ont les mêmes empreintes que les originaux. La synchronisation sur les serveurs OneDrive n’a pas été vérifiée. Le ZIP R06 dans les deux emplacements conserve son empreinte d’origine.
+
+**Publication vérifiée.** La révision du jeu est `3fe97465a23a9967d0c23776f4d00ded1fb4e2d8`. [GitHub Pages a déployé cette révision](https://github.com/orivexapro/19-42-arg/actions/runs/46902541018). Sur [le jeu public](https://orivexapro.github.io/19-42-arg/), Chrome a lu les 16 secondes en plein écran avec audio, 480 images décodées, aucune image perdue et aucune attente après démarrage. Les six applications, l’ouverture d’un fichier, la barre des tâches, la reprise de partie, les commandes de relecture, la langue et le passage au bureau en cas d’erreur vidéo ont été exercés. La suite Node a réussi ses 51 tests. Les MP4 publics ont été téléchargés et comparés aux originaux.
+
+| Fichier | SHA-256 |
+| --- | --- |
+| Master HQ | `7c5c064915a78b0b850c6b1e0c23f5c3b64b3e879780b6b83bec3f4e88bd63d3` |
+| Copie web | `93da18dd52419184d1e3e65739d42963d9b5106210799d303bc54c11cb8d1594` |
+| Archive de production | `4b1c0556110b9a54f69b5a006ac529a4ddd721b71c4209a363fee111d8f9345c` |
+
+La livraison de l’introduction est terminée. Pour une restauration, décompresser `19-41_Production_FINAL_R01.zip`, contrôler `SHA256SUMS.txt`, puis ouvrir la scène sous `assets/cinematic/blender/`.
 
 
 ## Paris-Braise R06 · production du 30 novembre
